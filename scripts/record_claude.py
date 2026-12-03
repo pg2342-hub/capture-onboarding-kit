@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -24,23 +25,41 @@ from kit import bidcall  # noqa: E402
 OUT = ROOT / "runs" / "claude"
 
 
-def record(items: list[tuple[str, dict]], path: Path, client) -> None:
+def record(items: list[tuple[str, dict]], path: Path, client, fill: bool = False) -> None:
     def one(item):
         cid, a = item
         err = ""
-        for _ in range(3):
+        for i in range(6):
             try:
                 draft, usage = bidcall.live(a, client)
+                usage["repriced"] = True
                 return {"id": cid, "draft": draft, "usage": usage}
+            except anthropic.RateLimitError as exc:  # concurrency limit: wait and retry, never record it as an answer
+                err = f"{type(exc).__name__}: {exc}"
+                time.sleep(5 * 2**i)
             except Exception as exc:
                 err = f"{type(exc).__name__}: {exc}"
         return {"id": cid, "draft": None, "usage": {"cost_usd": 0, "latency_s": 0}, "error": err}
 
-    probe = one(items[0])
-    if "error" in probe:
-        sys.exit(f"First call failed, stopping: {probe['error']}")
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        res = [probe] + list(pool.map(one, items[1:]))
+    if fill and path.exists():
+        # Re-call only the cases whose earlier call failed (rate limits); answers already recorded are kept.
+        old = [json.loads(l) for l in path.read_text(encoding="utf-8").splitlines()]
+        todo = {r["id"] for r in old if "error" in r}
+        byid = dict(items)
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            redo = {r["id"]: r for r in pool.map(one, [(i, byid[i]) for i in sorted(todo)])}
+        res = [redo.get(r["id"], r) for r in old]
+        for r in res:  # earlier recordings priced cache reads at 5% of input; the list price is 10%
+            u = r["usage"]
+            if u.get("cache_read") and not u.get("repriced"):
+                u["cost_usd"] = round(u["cost_usd"] + u["cache_read"] * 4.0 / 1e6 * 0.05, 5)
+                u["repriced"] = True
+    else:
+        probe = one(items[0])
+        if "error" in probe:
+            sys.exit(f"First call failed, stopping: {probe['error']}")
+        with ThreadPoolExecutor(max_workers=3) as pool:
+            res = [probe] + list(pool.map(one, items[1:]))
     res.sort(key=lambda r: r["id"])
     path.write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in res), encoding="utf-8")
     errs = [x for x in res if "error" in x]
@@ -55,6 +74,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--runs", type=int, default=3)
     ap.add_argument("--inbox", type=int, default=300)
+    ap.add_argument("--fill", action="store_true", help="only re-call entries that failed in existing files")
     a = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     client = anthropic.Anthropic()
@@ -63,6 +83,6 @@ if __name__ == "__main__":
         cases = [json.loads(l) for l in cases_path.read_text().splitlines()]
         items = [(c["id"], c["input"]["award"]) for c in cases]
         for k in range(1, a.runs + 1):
-            record(items, OUT / f"eval_run{k}.jsonl", client)
+            record(items, OUT / f"eval_run{k}.jsonl", client, a.fill)
     raw = json.loads((ROOT / "data" / "raw" / "recompetes.json").read_text())["awards"][: a.inbox]
-    record([(r["internal_id"], r) for r in raw], OUT / "inbox.jsonl", client)
+    record([(r["internal_id"], r) for r in raw], OUT / "inbox.jsonl", client, a.fill)

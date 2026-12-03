@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
     inputs:
       step:
-        description: "fetch = pull USAspending only; claude = record Claude runs on the labeled cases; all = both"
+        description: "fetch = pull USAspending only; claude = record Claude runs; fill = re-call only failed calls; all = fetch + claude"
         type: choice
-        options: [fetch, claude, all]
+        options: [fetch, claude, fill, all]
         default: all
 permissions:
   contents: write
@@ -18,8 +18,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - name: Pull recompete candidates and past performance from USAspending
-        if: inputs.step != 'claude'
+      - name: Pull recompete candidates from USAspending
+        if: inputs.step == 'fetch' || inputs.step == 'all'
         run: python scripts/fetch_usaspending.py
       - name: Record live Claude calls (3 runs of the labeled cases, plus the full inbox once)
         if: inputs.step != 'fetch'
@@ -27,7 +27,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           test -n "$ANTHROPIC_API_KEY" || { echo "Add the ANTHROPIC_API_KEY repository secret first"; exit 1; }
-          python scripts/record_claude.py
+          if [ "${{ inputs.step }}" = fill ]; then python scripts/record_claude.py --fill; else python scripts/record_claude.py; fi
       - name: Grade and rebuild the demo
         run: |
           if [ -f data/eval_cases.jsonl ]; then

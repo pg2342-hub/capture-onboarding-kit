@@ -31,6 +31,6 @@ def call(system: str, user: str, schema: dict, client=None) -> tuple[dict, dict]
     u = msg.usage
     cache_read = getattr(u, "cache_read_input_tokens", 0) or 0
     cache_write = getattr(u, "cache_creation_input_tokens", 0) or 0
-    cost = u.input_tokens * PRICE_IN + cache_read * PRICE_IN * 0.05 + cache_write * PRICE_IN * 1.25 + u.output_tokens * PRICE_OUT
+    cost = u.input_tokens * PRICE_IN + cache_read * PRICE_IN * 0.1 + cache_write * PRICE_IN * 1.25 + u.output_tokens * PRICE_OUT
     return json.loads(text), {"model": msg.model, "latency_s": round(latency, 2), "cost_usd": round(cost, 5),
                               "input_tokens": u.input_tokens, "cache_read": cache_read, "output_tokens": u.output_tokens}
