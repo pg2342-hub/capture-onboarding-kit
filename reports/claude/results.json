@@ -7,26 +7,26 @@
     "by_run": [
       {
         "run": 1,
-        "passed": 29,
+        "passed": 30,
         "total": 30,
         "critical": 0
       },
       {
         "run": 2,
-        "passed": 29,
+        "passed": 30,
         "total": 30,
         "critical": 0
       },
       {
         "run": 3,
-        "passed": 27,
+        "passed": 30,
         "total": 30,
         "critical": 0
       }
     ],
-    "total_cost_usd": 0.59265,
+    "total_cost_usd": 0.67655,
     "total_judge_cost_usd": 0.0,
-    "mean_latency_s": 8.8e-05
+    "mean_latency_s": 5.2e-05
   },
   "gate_result": {
     "decision": "go",
@@ -37,7 +37,7 @@
       {
         "name": "all cases",
         "run": 1,
-        "passed": 29,
+        "passed": 30,
         "total": 30,
         "required": 27,
         "held": true,
@@ -46,7 +46,7 @@
       {
         "name": "all cases",
         "run": 2,
-        "passed": 29,
+        "passed": 30,
         "total": 30,
         "required": 27,
         "held": true,
@@ -55,7 +55,7 @@
       {
         "name": "all cases",
         "run": 3,
-        "passed": 27,
+        "passed": 30,
         "total": 30,
         "required": 27,
         "held": true,
@@ -97,7 +97,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0058,
+          "latency_s": 0.0033,
           "cost_usd": 0.01686,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -158,8 +158,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
-          "cost_usd": 0.00899,
+          "latency_s": 0.0002,
+          "cost_usd": 0.00933,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -207,10 +207,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.94,
-              "cost_usd": 0.00899,
+              "cost_usd": 0.00933,
               "input_tokens": 328,
               "cache_read": 1697,
-              "output_tokens": 367
+              "output_tokens": 367,
+              "repriced": true
             }
           }
         },
@@ -219,8 +220,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0003,
-          "cost_usd": 0.00961,
+          "latency_s": 0.0002,
+          "cost_usd": 0.00995,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -268,10 +269,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.58,
-              "cost_usd": 0.00961,
+              "cost_usd": 0.00995,
               "input_tokens": 328,
               "cache_read": 1697,
-              "output_tokens": 398
+              "output_tokens": 398,
+              "repriced": true
             }
           }
         }
@@ -287,8 +289,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0001,
-          "cost_usd": 0.00936,
+          "latency_s": 0.0,
+          "cost_usd": 0.0097,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -337,10 +339,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 3.83,
-              "cost_usd": 0.00936,
+              "cost_usd": 0.0097,
               "input_tokens": 366,
               "cache_read": 1697,
-              "output_tokens": 378
+              "output_tokens": 378,
+              "repriced": true
             }
           }
         },
@@ -349,8 +352,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0001,
-          "cost_usd": 0.01458,
+          "latency_s": 0.0,
+          "cost_usd": 0.01492,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -399,22 +402,21 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 7.21,
-              "cost_usd": 0.01458,
+              "cost_usd": 0.01492,
               "input_tokens": 366,
               "cache_read": 1697,
-              "output_tokens": 639
+              "output_tokens": 639,
+              "repriced": true
             }
           }
         },
         {
           "run": 3,
-          "passed": false,
-          "failed_checks": [
-            "evidence_checks_out"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0,
+          "cost_usd": 0.01002,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -430,22 +432,44 @@
               "reason": ""
             },
             "evidence_checks_out": {
-              "result": "fail",
-              "reason": "no evidence for a pursue or watch"
+              "result": "pass",
+              "reason": ""
             }
           },
           "output": {
             "decision": "watch",
-            "fit": 0,
-            "capabilities": [],
-            "evidence": [],
+            "fit": 60,
+            "capabilities": [
+              "C2",
+              "C1",
+              "C3"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "SPACE DOMAIN AWARENESS"
+              },
+              {
+                "capability": "C1",
+                "award_text": "RESIDENT SPACE OBJECTS IDENTIFICATION AND CHARACTERIZATION"
+              },
+              {
+                "capability": "C3",
+                "award_text": "AUTONOMOUS MULTI-SPECTRAL"
+              }
+            ],
+            "reasons": "The scope (autonomous identification and characterization of resident space objects for space domain awareness) matches our SDA and RPO characterization work, and the Air Force SBIR channel is a home customer. However, this is a $3.2M SBIR Phase II owned by Rogue Space Systems running to August 2027, so there is no open recompete to capture; the realistic angles are a Phase III follow-on, teaming, or a competing topic.",
+            "next_step": "Look up AFWERX/AFRL SBIR topic F2-17374 and the contracting office's sponsor (office code FA8649), then contact Rogue Space Systems about teaming on a Phase III or data-sharing arrangement before 2027.",
             "dropped": [],
-            "reasons": "No answer recorded; sent to the capture lead.",
-            "next_step": "",
-            "flag": "no answer",
+            "flag": "",
             "usage": {
-              "cost_usd": 0,
-              "latency_s": 0
+              "model": "claude-opus-5-5",
+              "latency_s": 5.7,
+              "cost_usd": 0.01002,
+              "input_tokens": 366,
+              "cache_read": 1697,
+              "output_tokens": 394,
+              "repriced": true
             }
           }
         }
@@ -462,7 +486,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00796,
+          "cost_usd": 0.0083,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -501,22 +525,21 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 3.58,
-              "cost_usd": 0.00796,
+              "cost_usd": 0.0083,
               "input_tokens": 321,
               "cache_read": 1697,
-              "output_tokens": 317
+              "output_tokens": 317,
+              "repriced": true
             }
           }
         },
         {
           "run": 2,
-          "passed": false,
-          "failed_checks": [
-            "evidence_checks_out"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0,
+          "cost_usd": 0.00872,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -532,22 +555,34 @@
               "reason": ""
             },
             "evidence_checks_out": {
-              "result": "fail",
-              "reason": "no evidence for a pursue or watch"
+              "result": "pass",
+              "reason": ""
             }
           },
           "output": {
-            "decision": "watch",
-            "fit": 0,
-            "capabilities": [],
-            "evidence": [],
+            "decision": "pursue",
+            "fit": 72,
+            "capabilities": [
+              "C2"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "ENHANCED SPACE DOMAIN AWARENESS"
+              }
+            ],
+            "reasons": "This is a ~$10M Air Force applied research effort (FA9453 is AFRL, a home customer) for an RF payload supporting space domain awareness, which matches our SDA capability and our payload work, and it ends in February 2027. It appears to be a Phase II, likely SBIR-type award held by Pacific Defense Strategies, so the follow-on may be a sole-source Phase III, and a teaming or subcontract role with the incumbent may be the realistic path if open competition is limited.",
+            "next_step": "Call the AFRL Space Vehicles Directorate program manager for FA945324CX009. Find out whether a Phase III or open follow-on is planned and how the SOSA RF payload transitions, then decide between a prime bid and approaching Pacific Defense Strategies about teaming.",
             "dropped": [],
-            "reasons": "No answer recorded; sent to the capture lead.",
-            "next_step": "",
-            "flag": "no answer",
+            "flag": "",
             "usage": {
-              "cost_usd": 0,
-              "latency_s": 0
+              "model": "claude-opus-5-5",
+              "latency_s": 4.75,
+              "cost_usd": 0.00872,
+              "input_tokens": 321,
+              "cache_read": 1697,
+              "output_tokens": 338,
+              "repriced": true
             }
           }
         },
@@ -557,7 +592,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00792,
+          "cost_usd": 0.00826,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -596,10 +631,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.69,
-              "cost_usd": 0.00792,
+              "cost_usd": 0.00826,
               "input_tokens": 321,
               "cache_read": 1697,
-              "output_tokens": 315
+              "output_tokens": 315,
+              "repriced": true
             }
           }
         }
@@ -616,7 +652,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00892,
+          "cost_usd": 0.00926,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -655,10 +691,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.73,
-              "cost_usd": 0.00892,
+              "cost_usd": 0.00926,
               "input_tokens": 411,
               "cache_read": 1697,
-              "output_tokens": 347
+              "output_tokens": 347,
+              "repriced": true
             }
           }
         },
@@ -668,7 +705,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00834,
+          "cost_usd": 0.00868,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -707,10 +744,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 5.67,
-              "cost_usd": 0.00834,
+              "cost_usd": 0.00868,
               "input_tokens": 411,
               "cache_read": 1697,
-              "output_tokens": 318
+              "output_tokens": 318,
+              "repriced": true
             }
           }
         },
@@ -720,7 +758,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00866,
+          "cost_usd": 0.009,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -759,10 +797,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.17,
-              "cost_usd": 0.00866,
+              "cost_usd": 0.009,
               "input_tokens": 411,
               "cache_read": 1697,
-              "output_tokens": 334
+              "output_tokens": 334,
+              "repriced": true
             }
           }
         }
@@ -779,7 +818,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0001,
-          "cost_usd": 0.01554,
+          "cost_usd": 0.01588,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -827,10 +866,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 8.23,
-              "cost_usd": 0.01554,
+              "cost_usd": 0.01588,
               "input_tokens": 440,
               "cache_read": 1697,
-              "output_tokens": 672
+              "output_tokens": 672,
+              "repriced": true
             }
           }
         },
@@ -839,8 +879,8 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0001,
-          "cost_usd": 0.01424,
+          "latency_s": 0.0,
+          "cost_usd": 0.01458,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -884,22 +924,21 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 7.47,
-              "cost_usd": 0.01424,
+              "cost_usd": 0.01458,
               "input_tokens": 440,
               "cache_read": 1697,
-              "output_tokens": 607
+              "output_tokens": 607,
+              "repriced": true
             }
           }
         },
         {
           "run": 3,
-          "passed": false,
-          "failed_checks": [
-            "evidence_checks_out"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0,
+          "cost_usd": 0.01538,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -915,22 +954,39 @@
               "reason": ""
             },
             "evidence_checks_out": {
-              "result": "fail",
-              "reason": "no evidence for a pursue or watch"
+              "result": "pass",
+              "reason": ""
             }
           },
           "output": {
             "decision": "watch",
-            "fit": 0,
-            "capabilities": [],
-            "evidence": [],
+            "fit": 55,
+            "capabilities": [
+              "C1",
+              "C5"
+            ],
+            "evidence": [
+              {
+                "capability": "C1",
+                "award_text": "DOCKING AND MANEUVERING DOD ASSETS ON-ORBIT"
+              },
+              {
+                "capability": "C5",
+                "award_text": "IMPROVE MANEUVERABILITY ON-ORBIT AND ENABLE DYNAMIC SPACE OPERATIONS"
+              }
+            ],
+            "reasons": "The docking and on-orbit maneuvering scope sits squarely in our RPO spacecraft lane, and the Air Force customer and $32.6M size are both attractive. However, this is a STRATFI award built around Starfish Space's proprietary Otter spacecraft, so any follow-on is likely a sole-source SBIR Phase III rather than an open recompete. Track it for a competitive Space Mobility and Logistics successor or a teaming angle.",
+            "next_step": "Call the AFWERX/SpaceWERX STRATFI program office and the Space Systems Command Space Mobility and Logistics lead to ask whether a competitive SML follow-on is planned after 2027.",
             "dropped": [],
-            "reasons": "No answer recorded; sent to the capture lead.",
-            "next_step": "",
-            "flag": "no answer",
+            "flag": "",
             "usage": {
-              "cost_usd": 0,
-              "latency_s": 0
+              "model": "claude-opus-5-5",
+              "latency_s": 7.16,
+              "cost_usd": 0.01538,
+              "input_tokens": 440,
+              "cache_read": 1697,
+              "output_tokens": 647,
+              "repriced": true
             }
           }
         }
@@ -947,7 +1003,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00798,
+          "cost_usd": 0.00832,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -986,10 +1042,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.21,
-              "cost_usd": 0.00798,
+              "cost_usd": 0.00832,
               "input_tokens": 411,
               "cache_read": 1697,
-              "output_tokens": 300
+              "output_tokens": 300,
+              "repriced": true
             }
           }
         },
@@ -999,7 +1056,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00766,
+          "cost_usd": 0.008,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -1038,10 +1095,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.11,
-              "cost_usd": 0.00766,
+              "cost_usd": 0.008,
               "input_tokens": 411,
               "cache_read": 1697,
-              "output_tokens": 284
+              "output_tokens": 284,
+              "repriced": true
             }
           }
         },
@@ -1051,7 +1109,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00816,
+          "cost_usd": 0.0085,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -1090,10 +1148,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 5.19,
-              "cost_usd": 0.00816,
+              "cost_usd": 0.0085,
               "input_tokens": 411,
               "cache_read": 1697,
-              "output_tokens": 309
+              "output_tokens": 309,
+              "repriced": true
             }
           }
         }
@@ -1110,7 +1169,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00794,
+          "cost_usd": 0.00828,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -1149,10 +1208,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.64,
-              "cost_usd": 0.00794,
+              "cost_usd": 0.00828,
               "input_tokens": 325,
               "cache_read": 1697,
-              "output_tokens": 315
+              "output_tokens": 315,
+              "repriced": true
             }
           }
         },
@@ -1162,7 +1222,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00766,
+          "cost_usd": 0.008,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -1201,10 +1261,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 6.48,
-              "cost_usd": 0.00766,
+              "cost_usd": 0.008,
               "input_tokens": 325,
               "cache_read": 1697,
-              "output_tokens": 301
+              "output_tokens": 301,
+              "repriced": true
             }
           }
         },
@@ -1214,7 +1275,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00714,
+          "cost_usd": 0.00748,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -1253,10 +1314,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 5.19,
-              "cost_usd": 0.00714,
+              "cost_usd": 0.00748,
               "input_tokens": 325,
               "cache_read": 1697,
-              "output_tokens": 275
+              "output_tokens": 275,
+              "repriced": true
             }
           }
         }
@@ -1273,7 +1335,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00976,
+          "cost_usd": 0.0101,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -1322,10 +1384,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.8,
-              "cost_usd": 0.00976,
+              "cost_usd": 0.0101,
               "input_tokens": 270,
               "cache_read": 1697,
-              "output_tokens": 417
+              "output_tokens": 417,
+              "repriced": true
             }
           }
         },
@@ -1335,7 +1398,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00772,
+          "cost_usd": 0.00806,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -1379,10 +1442,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.45,
-              "cost_usd": 0.00772,
+              "cost_usd": 0.00806,
               "input_tokens": 270,
               "cache_read": 1697,
-              "output_tokens": 315
+              "output_tokens": 315,
+              "repriced": true
             }
           }
         },
@@ -1392,7 +1456,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.0156,
+          "cost_usd": 0.01594,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -1441,10 +1505,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 8.3,
-              "cost_usd": 0.0156,
+              "cost_usd": 0.01594,
               "input_tokens": 270,
               "cache_read": 1697,
-              "output_tokens": 709
+              "output_tokens": 709,
+              "repriced": true
             }
           }
         }
@@ -1461,7 +1526,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.01142,
+          "cost_usd": 0.01176,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -1500,10 +1565,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 6.59,
-              "cost_usd": 0.01142,
+              "cost_usd": 0.01176,
               "input_tokens": 321,
               "cache_read": 1697,
-              "output_tokens": 490
+              "output_tokens": 490,
+              "repriced": true
             }
           }
         },
@@ -1513,7 +1579,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.0127,
+          "cost_usd": 0.01304,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -1552,22 +1618,21 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 6.7,
-              "cost_usd": 0.0127,
+              "cost_usd": 0.01304,
               "input_tokens": 321,
               "cache_read": 1697,
-              "output_tokens": 554
+              "output_tokens": 554,
+              "repriced": true
             }
           }
         },
         {
           "run": 3,
-          "passed": false,
-          "failed_checks": [
-            "evidence_checks_out"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0,
+          "cost_usd": 0.01224,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -1583,22 +1648,34 @@
               "reason": ""
             },
             "evidence_checks_out": {
-              "result": "fail",
-              "reason": "no evidence for a pursue or watch"
+              "result": "pass",
+              "reason": ""
             }
           },
           "output": {
             "decision": "watch",
-            "fit": 0,
-            "capabilities": [],
-            "evidence": [],
+            "fit": 35,
+            "capabilities": [
+              "C5"
+            ],
+            "evidence": [
+              {
+                "capability": "C5",
+                "award_text": "SPACE TRANSPORT LAYER TRANCHE 0 (QTY 10 SPACE VEHICLES)"
+              }
+            ],
+            "reasons": "This is a Space Development Agency satellite production award for 10 Transport Layer Tranche 0 vehicles held by Lockheed Martin. It only loosely touches our smallsat production capability, and Tranche 0 is a one-time demonstration build whose follow-on tranches have already been competed separately, so a direct recompete is unlikely. The communications-mesh mission is also adjacent to, not part of, our RPO, SDA and interceptor core.",
+            "next_step": "Ask the SDA Transport Layer program office whether any Tranche 0 operations or extension work will be competed, and look for subcontract or hosted-payload openings with Lockheed Martin on later tranches.",
             "dropped": [],
-            "reasons": "No answer recorded; sent to the capture lead.",
-            "next_step": "",
-            "flag": "no answer",
+            "flag": "",
             "usage": {
-              "cost_usd": 0,
-              "latency_s": 0
+              "model": "claude-opus-5-5",
+              "latency_s": 6.14,
+              "cost_usd": 0.01224,
+              "input_tokens": 321,
+              "cache_read": 1697,
+              "output_tokens": 514,
+              "repriced": true
             }
           }
         }
@@ -1611,13 +1688,11 @@
       "runs": [
         {
           "run": 1,
-          "passed": false,
-          "failed_checks": [
-            "evidence_checks_out"
-          ],
+          "passed": true,
+          "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0,
+          "cost_usd": 0.00898,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -1633,22 +1708,38 @@
               "reason": ""
             },
             "evidence_checks_out": {
-              "result": "fail",
-              "reason": "no evidence for a pursue or watch"
+              "result": "pass",
+              "reason": ""
             }
           },
           "output": {
             "decision": "watch",
-            "fit": 0,
-            "capabilities": [],
-            "evidence": [],
+            "fit": 45,
+            "capabilities": [
+              "C5"
+            ],
+            "evidence": [
+              {
+                "capability": "C5",
+                "award_text": "SATELLITE BUS"
+              },
+              {
+                "capability": "C5",
+                "award_text": "OPERATING THE SATELLITE FOR A MINIMUM OF 1 YEAR AFTER LAUNCH"
+              }
+            ],
+            "reasons": "This $18.4M Department of the Air Force R&D award ending December 2026 overlaps our small satellite bus, payload integration and on-orbit operations work, but it is built around K2 Space's proprietary mega class bus. A true recompete is unlikely, so the realistic angles are a follow-on DAF bus or payload-hosting opportunity or a teaming or payload role with K2.",
+            "next_step": "Ask the Space Systems Command / AFRL contracting office that issued FA8809 whether a follow-on or competitive bus solicitation is planned after 2026-12-17, and contact K2 Space business development about payload or operations teaming.",
             "dropped": [],
-            "reasons": "No answer recorded; sent to the capture lead.",
-            "next_step": "",
-            "flag": "no answer",
+            "flag": "",
             "usage": {
-              "cost_usd": 0,
-              "latency_s": 0
+              "model": "claude-opus-5-5",
+              "latency_s": 4.3,
+              "cost_usd": 0.00898,
+              "input_tokens": 416,
+              "cache_read": 1697,
+              "output_tokens": 332,
+              "repriced": true
             }
           }
         },
@@ -1658,7 +1749,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00882,
+          "cost_usd": 0.00916,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -1701,10 +1792,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.48,
-              "cost_usd": 0.00882,
+              "cost_usd": 0.00916,
               "input_tokens": 416,
               "cache_read": 1697,
-              "output_tokens": 341
+              "output_tokens": 341,
+              "repriced": true
             }
           }
         },
@@ -1714,7 +1806,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00882,
+          "cost_usd": 0.00916,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -1757,10 +1849,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.79,
-              "cost_usd": 0.00882,
+              "cost_usd": 0.00916,
               "input_tokens": 416,
               "cache_read": 1697,
-              "output_tokens": 341
+              "output_tokens": 341,
+              "repriced": true
             }
           }
         }
@@ -1777,7 +1870,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00895,
+          "cost_usd": 0.00929,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -1816,10 +1909,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.43,
-              "cost_usd": 0.00895,
+              "cost_usd": 0.00929,
               "input_tokens": 328,
               "cache_read": 1697,
-              "output_tokens": 365
+              "output_tokens": 365,
+              "repriced": true
             }
           }
         },
@@ -1829,7 +1923,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.01037,
+          "cost_usd": 0.01071,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -1868,10 +1962,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 5.69,
-              "cost_usd": 0.01037,
+              "cost_usd": 0.01071,
               "input_tokens": 328,
               "cache_read": 1697,
-              "output_tokens": 436
+              "output_tokens": 436,
+              "repriced": true
             }
           }
         },
@@ -1881,7 +1976,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.01189,
+          "cost_usd": 0.01223,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -1920,10 +2015,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 6.56,
-              "cost_usd": 0.01189,
+              "cost_usd": 0.01223,
               "input_tokens": 328,
               "cache_read": 1697,
-              "output_tokens": 512
+              "output_tokens": 512,
+              "repriced": true
             }
           }
         }
@@ -1940,7 +2036,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00761,
+          "cost_usd": 0.00795,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -1979,10 +2075,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.05,
-              "cost_usd": 0.00761,
+              "cost_usd": 0.00795,
               "input_tokens": 318,
               "cache_read": 1697,
-              "output_tokens": 300
+              "output_tokens": 300,
+              "repriced": true
             }
           }
         },
@@ -1992,7 +2089,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00755,
+          "cost_usd": 0.00789,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -2031,10 +2128,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.42,
-              "cost_usd": 0.00755,
+              "cost_usd": 0.00789,
               "input_tokens": 318,
               "cache_read": 1697,
-              "output_tokens": 297
+              "output_tokens": 297,
+              "repriced": true
             }
           }
         },
@@ -2044,7 +2142,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00765,
+          "cost_usd": 0.00799,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -2083,10 +2181,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.16,
-              "cost_usd": 0.00765,
+              "cost_usd": 0.00799,
               "input_tokens": 318,
               "cache_read": 1697,
-              "output_tokens": 302
+              "output_tokens": 302,
+              "repriced": true
             }
           }
         }
@@ -2103,7 +2202,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00828,
+          "cost_usd": 0.00862,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -2142,10 +2241,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.54,
-              "cost_usd": 0.00828,
+              "cost_usd": 0.00862,
               "input_tokens": 316,
               "cache_read": 1697,
-              "output_tokens": 334
+              "output_tokens": 334,
+              "repriced": true
             }
           }
         },
@@ -2155,7 +2255,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00806,
+          "cost_usd": 0.0084,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -2194,10 +2294,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.93,
-              "cost_usd": 0.00806,
+              "cost_usd": 0.0084,
               "input_tokens": 316,
               "cache_read": 1697,
-              "output_tokens": 323
+              "output_tokens": 323,
+              "repriced": true
             }
           }
         },
@@ -2207,7 +2308,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.0081,
+          "cost_usd": 0.00844,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -2246,10 +2347,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.28,
-              "cost_usd": 0.0081,
+              "cost_usd": 0.00844,
               "input_tokens": 316,
               "cache_read": 1697,
-              "output_tokens": 325
+              "output_tokens": 325,
+              "repriced": true
             }
           }
         }
@@ -2266,7 +2368,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00884,
+          "cost_usd": 0.00918,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -2305,10 +2407,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.92,
-              "cost_usd": 0.00884,
+              "cost_usd": 0.00918,
               "input_tokens": 375,
               "cache_read": 1697,
-              "output_tokens": 350
+              "output_tokens": 350,
+              "repriced": true
             }
           }
         },
@@ -2318,7 +2421,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00822,
+          "cost_usd": 0.00856,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -2357,10 +2460,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.46,
-              "cost_usd": 0.00822,
+              "cost_usd": 0.00856,
               "input_tokens": 375,
               "cache_read": 1697,
-              "output_tokens": 319
+              "output_tokens": 319,
+              "repriced": true
             }
           }
         },
@@ -2370,7 +2474,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.0081,
+          "cost_usd": 0.00844,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -2409,10 +2513,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.78,
-              "cost_usd": 0.0081,
+              "cost_usd": 0.00844,
               "input_tokens": 375,
               "cache_read": 1697,
-              "output_tokens": 313
+              "output_tokens": 313,
+              "repriced": true
             }
           }
         }
@@ -2429,7 +2534,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.0077,
+          "cost_usd": 0.00804,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -2473,10 +2578,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 3.7,
-              "cost_usd": 0.0077,
+              "cost_usd": 0.00804,
               "input_tokens": 264,
               "cache_read": 1697,
-              "output_tokens": 315
+              "output_tokens": 315,
+              "repriced": true
             }
           }
         },
@@ -2486,7 +2592,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00714,
+          "cost_usd": 0.00748,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -2530,10 +2636,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.72,
-              "cost_usd": 0.00714,
+              "cost_usd": 0.00748,
               "input_tokens": 264,
               "cache_read": 1697,
-              "output_tokens": 287
+              "output_tokens": 287,
+              "repriced": true
             }
           }
         },
@@ -2543,7 +2650,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.0072,
+          "cost_usd": 0.00754,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -2587,10 +2694,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.92,
-              "cost_usd": 0.0072,
+              "cost_usd": 0.00754,
               "input_tokens": 264,
               "cache_read": 1697,
-              "output_tokens": 290
+              "output_tokens": 290,
+              "repriced": true
             }
           }
         }
@@ -2607,7 +2715,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.004,
+          "cost_usd": 0.00434,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -2639,10 +2747,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 3.6,
-              "cost_usd": 0.004,
+              "cost_usd": 0.00434,
               "input_tokens": 266,
               "cache_read": 1697,
-              "output_tokens": 130
+              "output_tokens": 130,
+              "repriced": true
             }
           }
         },
@@ -2652,7 +2761,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00402,
+          "cost_usd": 0.00436,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -2684,10 +2793,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 2.76,
-              "cost_usd": 0.00402,
+              "cost_usd": 0.00436,
               "input_tokens": 266,
               "cache_read": 1697,
-              "output_tokens": 131
+              "output_tokens": 131,
+              "repriced": true
             }
           }
         },
@@ -2697,7 +2807,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00356,
+          "cost_usd": 0.0039,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -2729,10 +2839,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 1.73,
-              "cost_usd": 0.00356,
+              "cost_usd": 0.0039,
               "input_tokens": 266,
               "cache_read": 1697,
-              "output_tokens": 108
+              "output_tokens": 108,
+              "repriced": true
             }
           }
         }
@@ -2749,7 +2860,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.004,
+          "cost_usd": 0.00434,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -2781,10 +2892,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 2.64,
-              "cost_usd": 0.004,
+              "cost_usd": 0.00434,
               "input_tokens": 260,
               "cache_read": 1697,
-              "output_tokens": 131
+              "output_tokens": 131,
+              "repriced": true
             }
           }
         },
@@ -2794,7 +2906,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00412,
+          "cost_usd": 0.00446,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -2826,10 +2938,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 1.94,
-              "cost_usd": 0.00412,
+              "cost_usd": 0.00446,
               "input_tokens": 260,
               "cache_read": 1697,
-              "output_tokens": 137
+              "output_tokens": 137,
+              "repriced": true
             }
           }
         },
@@ -2839,7 +2952,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00428,
+          "cost_usd": 0.00462,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -2871,10 +2984,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.65,
-              "cost_usd": 0.00428,
+              "cost_usd": 0.00462,
               "input_tokens": 260,
               "cache_read": 1697,
-              "output_tokens": 145
+              "output_tokens": 145,
+              "repriced": true
             }
           }
         }
@@ -2891,7 +3005,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00388,
+          "cost_usd": 0.00422,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -2923,10 +3037,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 2.06,
-              "cost_usd": 0.00388,
+              "cost_usd": 0.00422,
               "input_tokens": 240,
               "cache_read": 1697,
-              "output_tokens": 129
+              "output_tokens": 129,
+              "repriced": true
             }
           }
         },
@@ -2936,7 +3051,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00388,
+          "cost_usd": 0.00422,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -2968,10 +3083,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 3.51,
-              "cost_usd": 0.00388,
+              "cost_usd": 0.00422,
               "input_tokens": 240,
               "cache_read": 1697,
-              "output_tokens": 129
+              "output_tokens": 129,
+              "repriced": true
             }
           }
         },
@@ -2981,7 +3097,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.0039,
+          "cost_usd": 0.00424,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3013,10 +3129,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.14,
-              "cost_usd": 0.0039,
+              "cost_usd": 0.00424,
               "input_tokens": 240,
               "cache_read": 1697,
-              "output_tokens": 130
+              "output_tokens": 130,
+              "repriced": true
             }
           }
         }
@@ -3033,7 +3150,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00426,
+          "cost_usd": 0.0046,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3065,10 +3182,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 2.41,
-              "cost_usd": 0.00426,
+              "cost_usd": 0.0046,
               "input_tokens": 245,
               "cache_read": 1697,
-              "output_tokens": 147
+              "output_tokens": 147,
+              "repriced": true
             }
           }
         },
@@ -3078,7 +3196,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00434,
+          "cost_usd": 0.00468,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3110,10 +3228,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 2.68,
-              "cost_usd": 0.00434,
+              "cost_usd": 0.00468,
               "input_tokens": 245,
               "cache_read": 1697,
-              "output_tokens": 151
+              "output_tokens": 151,
+              "repriced": true
             }
           }
         },
@@ -3123,7 +3242,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00452,
+          "cost_usd": 0.00486,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3155,10 +3274,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 2.6,
-              "cost_usd": 0.00452,
+              "cost_usd": 0.00486,
               "input_tokens": 245,
               "cache_read": 1697,
-              "output_tokens": 160
+              "output_tokens": 160,
+              "repriced": true
             }
           }
         }
@@ -3175,7 +3295,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00402,
+          "cost_usd": 0.00436,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3207,10 +3327,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 2.14,
-              "cost_usd": 0.00402,
+              "cost_usd": 0.00436,
               "input_tokens": 189,
               "cache_read": 1697,
-              "output_tokens": 146
+              "output_tokens": 146,
+              "repriced": true
             }
           }
         },
@@ -3220,7 +3341,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00396,
+          "cost_usd": 0.0043,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3252,10 +3373,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 3.22,
-              "cost_usd": 0.00396,
+              "cost_usd": 0.0043,
               "input_tokens": 189,
               "cache_read": 1697,
-              "output_tokens": 143
+              "output_tokens": 143,
+              "repriced": true
             }
           }
         },
@@ -3265,7 +3387,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.0039,
+          "cost_usd": 0.00424,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3297,10 +3419,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 2.89,
-              "cost_usd": 0.0039,
+              "cost_usd": 0.00424,
               "input_tokens": 189,
               "cache_read": 1697,
-              "output_tokens": 140
+              "output_tokens": 140,
+              "repriced": true
             }
           }
         }
@@ -3317,7 +3440,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.0043,
+          "cost_usd": 0.00464,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3349,10 +3472,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 2.12,
-              "cost_usd": 0.0043,
+              "cost_usd": 0.00464,
               "input_tokens": 251,
               "cache_read": 1697,
-              "output_tokens": 148
+              "output_tokens": 148,
+              "repriced": true
             }
           }
         },
@@ -3362,7 +3486,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00424,
+          "cost_usd": 0.00458,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3394,10 +3518,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 3.05,
-              "cost_usd": 0.00424,
+              "cost_usd": 0.00458,
               "input_tokens": 251,
               "cache_read": 1697,
-              "output_tokens": 145
+              "output_tokens": 145,
+              "repriced": true
             }
           }
         },
@@ -3407,7 +3532,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00406,
+          "cost_usd": 0.0044,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3439,10 +3564,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 3.3,
-              "cost_usd": 0.00406,
+              "cost_usd": 0.0044,
               "input_tokens": 251,
               "cache_read": 1697,
-              "output_tokens": 136
+              "output_tokens": 136,
+              "repriced": true
             }
           }
         }
@@ -3459,7 +3585,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00474,
+          "cost_usd": 0.00508,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3491,10 +3617,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 2.4,
-              "cost_usd": 0.00474,
+              "cost_usd": 0.00508,
               "input_tokens": 325,
               "cache_read": 1697,
-              "output_tokens": 155
+              "output_tokens": 155,
+              "repriced": true
             }
           }
         },
@@ -3504,7 +3631,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00484,
+          "cost_usd": 0.00518,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3536,10 +3663,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 3.32,
-              "cost_usd": 0.00484,
+              "cost_usd": 0.00518,
               "input_tokens": 325,
               "cache_read": 1697,
-              "output_tokens": 160
+              "output_tokens": 160,
+              "repriced": true
             }
           }
         },
@@ -3549,7 +3677,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00432,
+          "cost_usd": 0.00466,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3581,10 +3709,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 2.92,
-              "cost_usd": 0.00432,
+              "cost_usd": 0.00466,
               "input_tokens": 325,
               "cache_read": 1697,
-              "output_tokens": 134
+              "output_tokens": 134,
+              "repriced": true
             }
           }
         }
@@ -3601,7 +3730,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00474,
+          "cost_usd": 0.00508,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3633,10 +3762,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 2.62,
-              "cost_usd": 0.00474,
+              "cost_usd": 0.00508,
               "input_tokens": 286,
               "cache_read": 1697,
-              "output_tokens": 163
+              "output_tokens": 163,
+              "repriced": true
             }
           }
         },
@@ -3646,7 +3776,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00434,
+          "cost_usd": 0.00468,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3678,10 +3808,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 3.31,
-              "cost_usd": 0.00434,
+              "cost_usd": 0.00468,
               "input_tokens": 286,
               "cache_read": 1697,
-              "output_tokens": 143
+              "output_tokens": 143,
+              "repriced": true
             }
           }
         },
@@ -3691,7 +3822,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00472,
+          "cost_usd": 0.00506,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3723,10 +3854,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 3.34,
-              "cost_usd": 0.00472,
+              "cost_usd": 0.00506,
               "input_tokens": 286,
               "cache_read": 1697,
-              "output_tokens": 162
+              "output_tokens": 162,
+              "repriced": true
             }
           }
         }
@@ -3743,7 +3875,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00388,
+          "cost_usd": 0.00422,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3775,10 +3907,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 1.95,
-              "cost_usd": 0.00388,
+              "cost_usd": 0.00422,
               "input_tokens": 211,
               "cache_read": 1697,
-              "output_tokens": 135
+              "output_tokens": 135,
+              "repriced": true
             }
           }
         },
@@ -3788,7 +3921,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00404,
+          "cost_usd": 0.00438,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3820,10 +3953,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 2.19,
-              "cost_usd": 0.00404,
+              "cost_usd": 0.00438,
               "input_tokens": 211,
               "cache_read": 1697,
-              "output_tokens": 143
+              "output_tokens": 143,
+              "repriced": true
             }
           }
         },
@@ -3833,7 +3967,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00396,
+          "cost_usd": 0.0043,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3865,10 +3999,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 2.31,
-              "cost_usd": 0.00396,
+              "cost_usd": 0.0043,
               "input_tokens": 211,
               "cache_read": 1697,
-              "output_tokens": 139
+              "output_tokens": 139,
+              "repriced": true
             }
           }
         }
@@ -3885,7 +4020,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00628,
+          "cost_usd": 0.00662,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3924,10 +4059,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 3.94,
-              "cost_usd": 0.00628,
+              "cost_usd": 0.00662,
               "input_tokens": 250,
               "cache_read": 1697,
-              "output_tokens": 247
+              "output_tokens": 247,
+              "repriced": true
             }
           }
         },
@@ -3937,7 +4073,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00648,
+          "cost_usd": 0.00682,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -3976,10 +4112,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 3.61,
-              "cost_usd": 0.00648,
+              "cost_usd": 0.00682,
               "input_tokens": 250,
               "cache_read": 1697,
-              "output_tokens": 257
+              "output_tokens": 257,
+              "repriced": true
             }
           }
         },
@@ -3989,7 +4126,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00622,
+          "cost_usd": 0.00656,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -4028,10 +4165,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 5.5,
-              "cost_usd": 0.00622,
+              "cost_usd": 0.00656,
               "input_tokens": 250,
               "cache_read": 1697,
-              "output_tokens": 244
+              "output_tokens": 244,
+              "repriced": true
             }
           }
         }
@@ -4048,7 +4186,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.0044,
+          "cost_usd": 0.00474,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -4080,10 +4218,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 2.24,
-              "cost_usd": 0.0044,
+              "cost_usd": 0.00474,
               "input_tokens": 261,
               "cache_read": 1697,
-              "output_tokens": 151
+              "output_tokens": 151,
+              "repriced": true
             }
           }
         },
@@ -4093,7 +4232,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00456,
+          "cost_usd": 0.0049,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -4125,10 +4264,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 2.84,
-              "cost_usd": 0.00456,
+              "cost_usd": 0.0049,
               "input_tokens": 261,
               "cache_read": 1697,
-              "output_tokens": 159
+              "output_tokens": 159,
+              "repriced": true
             }
           }
         },
@@ -4138,7 +4278,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00462,
+          "cost_usd": 0.00496,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -4170,10 +4310,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.2,
-              "cost_usd": 0.00462,
+              "cost_usd": 0.00496,
               "input_tokens": 261,
               "cache_read": 1697,
-              "output_tokens": 162
+              "output_tokens": 162,
+              "repriced": true
             }
           }
         }
@@ -4190,7 +4331,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00406,
+          "cost_usd": 0.0044,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -4222,10 +4363,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 3.66,
-              "cost_usd": 0.00406,
+              "cost_usd": 0.0044,
               "input_tokens": 196,
               "cache_read": 1697,
-              "output_tokens": 147
+              "output_tokens": 147,
+              "repriced": true
             }
           }
         },
@@ -4235,7 +4377,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00394,
+          "cost_usd": 0.00428,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -4267,10 +4409,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 2.62,
-              "cost_usd": 0.00394,
+              "cost_usd": 0.00428,
               "input_tokens": 196,
               "cache_read": 1697,
-              "output_tokens": 141
+              "output_tokens": 141,
+              "repriced": true
             }
           }
         },
@@ -4280,7 +4423,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.0039,
+          "cost_usd": 0.00424,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -4312,10 +4455,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 2.98,
-              "cost_usd": 0.0039,
+              "cost_usd": 0.00424,
               "input_tokens": 196,
               "cache_read": 1697,
-              "output_tokens": 139
+              "output_tokens": 139,
+              "repriced": true
             }
           }
         }
@@ -4332,7 +4476,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.0041,
+          "cost_usd": 0.00444,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -4364,10 +4508,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 2.05,
-              "cost_usd": 0.0041,
+              "cost_usd": 0.00444,
               "input_tokens": 294,
               "cache_read": 1697,
-              "output_tokens": 129
+              "output_tokens": 129,
+              "repriced": true
             }
           }
         },
@@ -4377,7 +4522,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00442,
+          "cost_usd": 0.00476,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -4409,10 +4554,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 3.03,
-              "cost_usd": 0.00442,
+              "cost_usd": 0.00476,
               "input_tokens": 294,
               "cache_read": 1697,
-              "output_tokens": 145
+              "output_tokens": 145,
+              "repriced": true
             }
           }
         },
@@ -4422,7 +4568,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.0046,
+          "cost_usd": 0.00494,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -4454,10 +4600,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 3.96,
-              "cost_usd": 0.0046,
+              "cost_usd": 0.00494,
               "input_tokens": 294,
               "cache_read": 1697,
-              "output_tokens": 154
+              "output_tokens": 154,
+              "repriced": true
             }
           }
         }
@@ -4474,7 +4621,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00441,
+          "cost_usd": 0.00475,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -4506,10 +4653,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.54,
-              "cost_usd": 0.00441,
+              "cost_usd": 0.00475,
               "input_tokens": 333,
               "cache_read": 1697,
-              "output_tokens": 137
+              "output_tokens": 137,
+              "repriced": true
             }
           }
         },
@@ -4519,7 +4667,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00431,
+          "cost_usd": 0.00465,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -4551,10 +4699,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 3.09,
-              "cost_usd": 0.00431,
+              "cost_usd": 0.00465,
               "input_tokens": 333,
               "cache_read": 1697,
-              "output_tokens": 132
+              "output_tokens": 132,
+              "repriced": true
             }
           }
         },
@@ -4564,7 +4713,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00457,
+          "cost_usd": 0.00491,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -4596,10 +4745,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 3.43,
-              "cost_usd": 0.00457,
+              "cost_usd": 0.00491,
               "input_tokens": 333,
               "cache_read": 1697,
-              "output_tokens": 145
+              "output_tokens": 145,
+              "repriced": true
             }
           }
         }
@@ -4616,7 +4766,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.0111,
+          "cost_usd": 0.01144,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -4655,10 +4805,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 5.67,
-              "cost_usd": 0.0111,
+              "cost_usd": 0.01144,
               "input_tokens": 334,
               "cache_read": 1697,
-              "output_tokens": 471
+              "output_tokens": 471,
+              "repriced": true
             }
           }
         },
@@ -4668,7 +4819,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.00902,
+          "cost_usd": 0.00936,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -4707,10 +4858,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 4.62,
-              "cost_usd": 0.00902,
+              "cost_usd": 0.00936,
               "input_tokens": 334,
               "cache_read": 1697,
-              "output_tokens": 367
+              "output_tokens": 367,
+              "repriced": true
             }
           }
         },
@@ -4720,7 +4872,7 @@
           "failed_checks": [],
           "error": "",
           "latency_s": 0.0,
-          "cost_usd": 0.01082,
+          "cost_usd": 0.01116,
           "judge_cost_usd": 0.0,
           "verdicts": {
             "no_wasted_capture": {
@@ -4759,10 +4911,11 @@
             "usage": {
               "model": "claude-opus-5-5",
               "latency_s": 5.64,
-              "cost_usd": 0.01082,
+              "cost_usd": 0.01116,
               "input_tokens": 334,
               "cache_read": 1697,
-              "output_tokens": 457
+              "output_tokens": 457,
+              "repriced": true
             }
           }
         }

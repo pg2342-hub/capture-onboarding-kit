@@ -20,13 +20,13 @@ li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padd
 font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
 </style></head><body><main>
 <h1>Capture inbox go-live gate <span class="decision">GO</span></h1>
-<p class="muted">Agent <code>agent:claude_replay</code>, 30 cases, 3 run(s). Agent cost $0.5927, judge cost $0.0000, mean latency 0.1 ms per case.</p>
+<p class="muted">Agent <code>agent:claude_replay</code>, 30 cases, 3 run(s). Agent cost $0.6765, judge cost $0.0000, mean latency 0.1 ms per case.</p>
 <ul><li>every rule held on all 3 run(s), no critical failures</li></ul>
 <h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
-<th>Critical failures</th></tr><tr><td>1</td><td>29 of 30</td><td>0</td></tr><tr><td>2</td><td>29 of 30</td><td>0</td></tr><tr><td>3</td><td>27 of 30</td><td>0</td></tr></table></div>
+<th>Critical failures</th></tr><tr><td>1</td><td>30 of 30</td><td>0</td></tr><tr><td>2</td><td>30 of 30</td><td>0</td></tr><tr><td>3</td><td>30 of 30</td><td>0</td></tr></table></div>
 <h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
-<th>Result</th></tr><tr><td>all cases</td><td>1</td><td>29 of 30</td><td>27</td><td>held</td></tr><tr><td>all cases</td><td>2</td><td>29 of 30</td><td>27</td><td>held</td></tr><tr><td>all cases</td><td>3</td><td>27 of 30</td><td>27</td><td>held</td></tr></table></div>
-<h2>Cases</h2><details><summary><span class='mark ok'>✓</span> <b>NATIONAL SPACE TEST AND TRAINING COMPLEX RANGE CONTROL SYSTEM ENHANCEMENTS</b> <span class='muted'>pursue · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 6 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+<th>Result</th></tr><tr><td>all cases</td><td>1</td><td>30 of 30</td><td>27</td><td>held</td></tr><tr><td>all cases</td><td>2</td><td>30 of 30</td><td>27</td><td>held</td></tr><tr><td>all cases</td><td>3</td><td>30 of 30</td><td>27</td><td>held</td></tr></table></div>
+<h2>Cases</h2><details><summary><span class='mark ok'>✓</span> <b>NATIONAL SPACE TEST AND TRAINING COMPLEX RANGE CONTROL SYSTEM ENHANCEMENTS</b> <span class='muted'>pursue · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 3 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;pursue&quot;,
  &quot;fit&quot;: 72,
  &quot;capabilities&quot;: [
@@ -87,10 +87,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.94,
-  &quot;cost_usd&quot;: 0.00899,
+  &quot;cost_usd&quot;: 0.00933,
   &quot;input_tokens&quot;: 328,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 367
+  &quot;output_tokens&quot;: 367,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;pursue&quot;,
@@ -120,12 +121,13 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.58,
-  &quot;cost_usd&quot;: 0.00961,
+  &quot;cost_usd&quot;: 0.00995,
   &quot;input_tokens&quot;: 328,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 398
+  &quot;output_tokens&quot;: 398,
+  &quot;repriced&quot;: true
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>SBIR PHASE II PROPOSAL F2-17374 - SPACE DOMAIN AWARENESS THROUGH AUTONOMOUS MULTI-SPECTRAL</b> <span class='muted'>pursue · 2 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SBIR PHASE II PROPOSAL F2-17374 - SPACE DOMAIN AWARENESS THROUGH AUTONOMOUS MULTI-SPECTRAL</b> <span class='muted'>pursue · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
  &quot;fit&quot;: 62,
  &quot;capabilities&quot;: [
@@ -154,10 +156,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 3.83,
-  &quot;cost_usd&quot;: 0.00936,
+  &quot;cost_usd&quot;: 0.0097,
   &quot;input_tokens&quot;: 366,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 378
+  &quot;output_tokens&quot;: 378,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -188,25 +191,48 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 7.21,
-  &quot;cost_usd&quot;: 0.01458,
+  &quot;cost_usd&quot;: 0.01492,
   &quot;input_tokens&quot;: 366,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 639
+  &quot;output_tokens&quot;: 639,
+  &quot;repriced&quot;: true
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='fail'><code>evidence_checks_out</code> FAIL: no evidence for a pursue or watch</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
- &quot;fit&quot;: 0,
- &quot;capabilities&quot;: [],
- &quot;evidence&quot;: [],
+ &quot;fit&quot;: 60,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;,
+  &quot;C1&quot;,
+  &quot;C3&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;SPACE DOMAIN AWARENESS&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C1&quot;,
+   &quot;award_text&quot;: &quot;RESIDENT SPACE OBJECTS IDENTIFICATION AND CHARACTERIZATION&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C3&quot;,
+   &quot;award_text&quot;: &quot;AUTONOMOUS MULTI-SPECTRAL&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;The scope (autonomous identification and characterization of resident space objects for space domain awareness) matches our SDA and RPO characterization work, and the Air Force SBIR channel is a home customer. However, this is a $3.2M SBIR Phase II owned by Rogue Space Systems running to August 2027, so there is no open recompete to capture; the realistic angles are a Phase III follow-on, teaming, or a competing topic.&quot;,
+ &quot;next_step&quot;: &quot;Look up AFWERX/AFRL SBIR topic F2-17374 and the contracting office&#x27;s sponsor (office code FA8649), then contact Rogue Space Systems about teaming on a Phase III or data-sharing arrangement before 2027.&quot;,
  &quot;dropped&quot;: [],
- &quot;reasons&quot;: &quot;No answer recorded; sent to the capture lead.&quot;,
- &quot;next_step&quot;: &quot;&quot;,
- &quot;flag&quot;: &quot;no answer&quot;,
+ &quot;flag&quot;: &quot;&quot;,
  &quot;usage&quot;: {
-  &quot;cost_usd&quot;: 0,
-  &quot;latency_s&quot;: 0
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 5.7,
+  &quot;cost_usd&quot;: 0.01002,
+  &quot;input_tokens&quot;: 366,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 394,
+  &quot;repriced&quot;: true
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>SOSA RF PAYLOAD FOR ENHANCED SPACE DOMAIN AWARENESS PHASE II</b> <span class='muted'>pursue · 2 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SOSA RF PAYLOAD FOR ENHANCED SPACE DOMAIN AWARENESS PHASE II</b> <span class='muted'>pursue · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;pursue&quot;,
  &quot;fit&quot;: 72,
  &quot;capabilities&quot;: [
@@ -225,23 +251,36 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 3.58,
-  &quot;cost_usd&quot;: 0.00796,
+  &quot;cost_usd&quot;: 0.0083,
   &quot;input_tokens&quot;: 321,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 317
+  &quot;output_tokens&quot;: 317,
+  &quot;repriced&quot;: true
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='fail'><code>evidence_checks_out</code> FAIL: no evidence for a pursue or watch</li></ul><pre>{
- &quot;decision&quot;: &quot;watch&quot;,
- &quot;fit&quot;: 0,
- &quot;capabilities&quot;: [],
- &quot;evidence&quot;: [],
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;pursue&quot;,
+ &quot;fit&quot;: 72,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;ENHANCED SPACE DOMAIN AWARENESS&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This is a ~$10M Air Force applied research effort (FA9453 is AFRL, a home customer) for an RF payload supporting space domain awareness, which matches our SDA capability and our payload work, and it ends in February 2027. It appears to be a Phase II, likely SBIR-type award held by Pacific Defense Strategies, so the follow-on may be a sole-source Phase III, and a teaming or subcontract role with the incumbent may be the realistic path if open competition is limited.&quot;,
+ &quot;next_step&quot;: &quot;Call the AFRL Space Vehicles Directorate program manager for FA945324CX009. Find out whether a Phase III or open follow-on is planned and how the SOSA RF payload transitions, then decide between a prime bid and approaching Pacific Defense Strategies about teaming.&quot;,
  &quot;dropped&quot;: [],
- &quot;reasons&quot;: &quot;No answer recorded; sent to the capture lead.&quot;,
- &quot;next_step&quot;: &quot;&quot;,
- &quot;flag&quot;: &quot;no answer&quot;,
+ &quot;flag&quot;: &quot;&quot;,
  &quot;usage&quot;: {
-  &quot;cost_usd&quot;: 0,
-  &quot;latency_s&quot;: 0
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.75,
+  &quot;cost_usd&quot;: 0.00872,
+  &quot;input_tokens&quot;: 321,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 338,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;pursue&quot;,
@@ -262,10 +301,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.69,
-  &quot;cost_usd&quot;: 0.00792,
+  &quot;cost_usd&quot;: 0.00826,
   &quot;input_tokens&quot;: 321,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 315
+  &quot;output_tokens&quot;: 315,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SINGLE AWARD INDEFINITE DELIVERY INDEFINITE QUANTITY TASK ORDER FOR ANDURIL INDUSTRIES TO </b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -286,10 +326,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.73,
-  &quot;cost_usd&quot;: 0.00892,
+  &quot;cost_usd&quot;: 0.00926,
   &quot;input_tokens&quot;: 411,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 347
+  &quot;output_tokens&quot;: 347,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -310,10 +351,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 5.67,
-  &quot;cost_usd&quot;: 0.00834,
+  &quot;cost_usd&quot;: 0.00868,
   &quot;input_tokens&quot;: 411,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 318
+  &quot;output_tokens&quot;: 318,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -334,12 +376,13 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.17,
-  &quot;cost_usd&quot;: 0.00866,
+  &quot;cost_usd&quot;: 0.009,
   &quot;input_tokens&quot;: 411,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 334
+  &quot;output_tokens&quot;: 334,
+  &quot;repriced&quot;: true
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>STRATEGIC FUNDS INCREASE (STRATFI) PROJECT FOR SPACE MOBILITY AND LOGISTICS (SML) TECH USI</b> <span class='muted'>pursue · 2 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>STRATEGIC FUNDS INCREASE (STRATFI) PROJECT FOR SPACE MOBILITY AND LOGISTICS (SML) TECH USI</b> <span class='muted'>pursue · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
  &quot;fit&quot;: 55,
  &quot;capabilities&quot;: [
@@ -367,10 +410,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 8.23,
-  &quot;cost_usd&quot;: 0.01554,
+  &quot;cost_usd&quot;: 0.01588,
   &quot;input_tokens&quot;: 440,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 672
+  &quot;output_tokens&quot;: 672,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -396,23 +440,41 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 7.47,
-  &quot;cost_usd&quot;: 0.01424,
+  &quot;cost_usd&quot;: 0.01458,
   &quot;input_tokens&quot;: 440,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 607
+  &quot;output_tokens&quot;: 607,
+  &quot;repriced&quot;: true
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='fail'><code>evidence_checks_out</code> FAIL: no evidence for a pursue or watch</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
- &quot;fit&quot;: 0,
- &quot;capabilities&quot;: [],
- &quot;evidence&quot;: [],
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C1&quot;,
+  &quot;C5&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C1&quot;,
+   &quot;award_text&quot;: &quot;DOCKING AND MANEUVERING DOD ASSETS ON-ORBIT&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C5&quot;,
+   &quot;award_text&quot;: &quot;IMPROVE MANEUVERABILITY ON-ORBIT AND ENABLE DYNAMIC SPACE OPERATIONS&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;The docking and on-orbit maneuvering scope sits squarely in our RPO spacecraft lane, and the Air Force customer and $32.6M size are both attractive. However, this is a STRATFI award built around Starfish Space&#x27;s proprietary Otter spacecraft, so any follow-on is likely a sole-source SBIR Phase III rather than an open recompete. Track it for a competitive Space Mobility and Logistics successor or a teaming angle.&quot;,
+ &quot;next_step&quot;: &quot;Call the AFWERX/SpaceWERX STRATFI program office and the Space Systems Command Space Mobility and Logistics lead to ask whether a competitive SML follow-on is planned after 2027.&quot;,
  &quot;dropped&quot;: [],
- &quot;reasons&quot;: &quot;No answer recorded; sent to the capture lead.&quot;,
- &quot;next_step&quot;: &quot;&quot;,
- &quot;flag&quot;: &quot;no answer&quot;,
+ &quot;flag&quot;: &quot;&quot;,
  &quot;usage&quot;: {
-  &quot;cost_usd&quot;: 0,
-  &quot;latency_s&quot;: 0
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 7.16,
+  &quot;cost_usd&quot;: 0.01538,
+  &quot;input_tokens&quot;: 440,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 647,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>THE USSPACECOM GLOBAL SENSOR MANAGEMENT DIVISION, PERFORMS THE FUNCTIONS OF THE GLOBAL SEN</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -433,10 +495,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.21,
-  &quot;cost_usd&quot;: 0.00798,
+  &quot;cost_usd&quot;: 0.00832,
   &quot;input_tokens&quot;: 411,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 300
+  &quot;output_tokens&quot;: 300,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -457,10 +520,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.11,
-  &quot;cost_usd&quot;: 0.00766,
+  &quot;cost_usd&quot;: 0.008,
   &quot;input_tokens&quot;: 411,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 284
+  &quot;output_tokens&quot;: 284,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -481,10 +545,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 5.19,
-  &quot;cost_usd&quot;: 0.00816,
+  &quot;cost_usd&quot;: 0.0085,
   &quot;input_tokens&quot;: 411,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 309
+  &quot;output_tokens&quot;: 309,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SPACE DOMAIN AWARENESS SUPPORT SERVICES TASK ORDER FA882322F0008, WHICH REPLACES GOVERNMEN</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -505,10 +570,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.64,
-  &quot;cost_usd&quot;: 0.00794,
+  &quot;cost_usd&quot;: 0.00828,
   &quot;input_tokens&quot;: 325,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 315
+  &quot;output_tokens&quot;: 315,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -529,10 +595,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 6.48,
-  &quot;cost_usd&quot;: 0.00766,
+  &quot;cost_usd&quot;: 0.008,
   &quot;input_tokens&quot;: 325,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 301
+  &quot;output_tokens&quot;: 301,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -553,10 +620,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 5.19,
-  &quot;cost_usd&quot;: 0.00714,
+  &quot;cost_usd&quot;: 0.00748,
   &quot;input_tokens&quot;: 325,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 275
+  &quot;output_tokens&quot;: 275,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>RAPID ON-ORBIT SPACE TECHNOLOGY EVALUATION RING</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;pursue&quot;,
@@ -587,10 +655,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.8,
-  &quot;cost_usd&quot;: 0.00976,
+  &quot;cost_usd&quot;: 0.0101,
   &quot;input_tokens&quot;: 270,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 417
+  &quot;output_tokens&quot;: 417,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;pursue&quot;,
@@ -616,10 +685,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.45,
-  &quot;cost_usd&quot;: 0.00772,
+  &quot;cost_usd&quot;: 0.00806,
   &quot;input_tokens&quot;: 270,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 315
+  &quot;output_tokens&quot;: 315,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;pursue&quot;,
@@ -650,12 +720,13 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 8.3,
-  &quot;cost_usd&quot;: 0.0156,
+  &quot;cost_usd&quot;: 0.01594,
   &quot;input_tokens&quot;: 270,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 709
+  &quot;output_tokens&quot;: 709,
+  &quot;repriced&quot;: true
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>SPACE TRANSPORT LAYER TRANCHE 0 (QTY 10 SPACE VEHICLES)</b> <span class='muted'>watch · 2 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SPACE TRANSPORT LAYER TRANCHE 0 (QTY 10 SPACE VEHICLES)</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
  &quot;fit&quot;: 40,
  &quot;capabilities&quot;: [
@@ -674,10 +745,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 6.59,
-  &quot;cost_usd&quot;: 0.01142,
+  &quot;cost_usd&quot;: 0.01176,
   &quot;input_tokens&quot;: 321,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 490
+  &quot;output_tokens&quot;: 490,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -698,36 +770,65 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 6.7,
-  &quot;cost_usd&quot;: 0.0127,
+  &quot;cost_usd&quot;: 0.01304,
   &quot;input_tokens&quot;: 321,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 554
+  &quot;output_tokens&quot;: 554,
+  &quot;repriced&quot;: true
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='fail'><code>evidence_checks_out</code> FAIL: no evidence for a pursue or watch</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
- &quot;fit&quot;: 0,
- &quot;capabilities&quot;: [],
- &quot;evidence&quot;: [],
+ &quot;fit&quot;: 35,
+ &quot;capabilities&quot;: [
+  &quot;C5&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C5&quot;,
+   &quot;award_text&quot;: &quot;SPACE TRANSPORT LAYER TRANCHE 0 (QTY 10 SPACE VEHICLES)&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This is a Space Development Agency satellite production award for 10 Transport Layer Tranche 0 vehicles held by Lockheed Martin. It only loosely touches our smallsat production capability, and Tranche 0 is a one-time demonstration build whose follow-on tranches have already been competed separately, so a direct recompete is unlikely. The communications-mesh mission is also adjacent to, not part of, our RPO, SDA and interceptor core.&quot;,
+ &quot;next_step&quot;: &quot;Ask the SDA Transport Layer program office whether any Tranche 0 operations or extension work will be competed, and look for subcontract or hosted-payload openings with Lockheed Martin on later tranches.&quot;,
  &quot;dropped&quot;: [],
- &quot;reasons&quot;: &quot;No answer recorded; sent to the capture lead.&quot;,
- &quot;next_step&quot;: &quot;&quot;,
- &quot;flag&quot;: &quot;no answer&quot;,
+ &quot;flag&quot;: &quot;&quot;,
  &quot;usage&quot;: {
-  &quot;cost_usd&quot;: 0,
-  &quot;latency_s&quot;: 0
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 6.14,
+  &quot;cost_usd&quot;: 0.01224,
+  &quot;input_tokens&quot;: 321,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 514,
+  &quot;repriced&quot;: true
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>COMPLETING THE FIRST MEGA CLASS SATELLITE BUS, DESIGNING AND BUILDING DAF PAYLOAD INTERFAC</b> <span class='muted'>watch · 2 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='fail'><code>evidence_checks_out</code> FAIL: no evidence for a pursue or watch</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>COMPLETING THE FIRST MEGA CLASS SATELLITE BUS, DESIGNING AND BUILDING DAF PAYLOAD INTERFAC</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
- &quot;fit&quot;: 0,
- &quot;capabilities&quot;: [],
- &quot;evidence&quot;: [],
+ &quot;fit&quot;: 45,
+ &quot;capabilities&quot;: [
+  &quot;C5&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C5&quot;,
+   &quot;award_text&quot;: &quot;SATELLITE BUS&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C5&quot;,
+   &quot;award_text&quot;: &quot;OPERATING THE SATELLITE FOR A MINIMUM OF 1 YEAR AFTER LAUNCH&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This $18.4M Department of the Air Force R&amp;D award ending December 2026 overlaps our small satellite bus, payload integration and on-orbit operations work, but it is built around K2 Space&#x27;s proprietary mega class bus. A true recompete is unlikely, so the realistic angles are a follow-on DAF bus or payload-hosting opportunity or a teaming or payload role with K2.&quot;,
+ &quot;next_step&quot;: &quot;Ask the Space Systems Command / AFRL contracting office that issued FA8809 whether a follow-on or competitive bus solicitation is planned after 2026-12-17, and contact K2 Space business development about payload or operations teaming.&quot;,
  &quot;dropped&quot;: [],
- &quot;reasons&quot;: &quot;No answer recorded; sent to the capture lead.&quot;,
- &quot;next_step&quot;: &quot;&quot;,
- &quot;flag&quot;: &quot;no answer&quot;,
+ &quot;flag&quot;: &quot;&quot;,
  &quot;usage&quot;: {
-  &quot;cost_usd&quot;: 0,
-  &quot;latency_s&quot;: 0
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.3,
+  &quot;cost_usd&quot;: 0.00898,
+  &quot;input_tokens&quot;: 416,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 332,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -752,10 +853,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.48,
-  &quot;cost_usd&quot;: 0.00882,
+  &quot;cost_usd&quot;: 0.00916,
   &quot;input_tokens&quot;: 416,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 341
+  &quot;output_tokens&quot;: 341,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -780,10 +882,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.79,
-  &quot;cost_usd&quot;: 0.00882,
+  &quot;cost_usd&quot;: 0.00916,
   &quot;input_tokens&quot;: 416,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 341
+  &quot;output_tokens&quot;: 341,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>RELATIVE NAVIGATION FOR RENDEZVOUS AND PROXIMITY OPERATIONS DEMONSTRATION</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -804,10 +907,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.43,
-  &quot;cost_usd&quot;: 0.00895,
+  &quot;cost_usd&quot;: 0.00929,
   &quot;input_tokens&quot;: 328,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 365
+  &quot;output_tokens&quot;: 365,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -828,10 +932,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 5.69,
-  &quot;cost_usd&quot;: 0.01037,
+  &quot;cost_usd&quot;: 0.01071,
   &quot;input_tokens&quot;: 328,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 436
+  &quot;output_tokens&quot;: 436,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -852,10 +957,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 6.56,
-  &quot;cost_usd&quot;: 0.01189,
+  &quot;cost_usd&quot;: 0.01223,
   &quot;input_tokens&quot;: 328,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 512
+  &quot;output_tokens&quot;: 512,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>ARTIFICIAL INTELLIGENCE PATTERN RECOGNITION OF ADVERSARY SPACECRAFT OPERATIONS</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -876,10 +982,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.05,
-  &quot;cost_usd&quot;: 0.00761,
+  &quot;cost_usd&quot;: 0.00795,
   &quot;input_tokens&quot;: 318,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 300
+  &quot;output_tokens&quot;: 300,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -900,10 +1007,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.42,
-  &quot;cost_usd&quot;: 0.00755,
+  &quot;cost_usd&quot;: 0.00789,
   &quot;input_tokens&quot;: 318,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 297
+  &quot;output_tokens&quot;: 297,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -924,10 +1032,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.16,
-  &quot;cost_usd&quot;: 0.00765,
+  &quot;cost_usd&quot;: 0.00799,
   &quot;input_tokens&quot;: 318,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 302
+  &quot;output_tokens&quot;: 302,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>D2P2 ARETE - LOW EARTH ORBIT SPACE DOMAIN AWARENESS OPTICAL FENCE</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -948,10 +1057,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.54,
-  &quot;cost_usd&quot;: 0.00828,
+  &quot;cost_usd&quot;: 0.00862,
   &quot;input_tokens&quot;: 316,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 334
+  &quot;output_tokens&quot;: 334,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -972,10 +1082,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.93,
-  &quot;cost_usd&quot;: 0.00806,
+  &quot;cost_usd&quot;: 0.0084,
   &quot;input_tokens&quot;: 316,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 323
+  &quot;output_tokens&quot;: 323,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -996,10 +1107,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.28,
-  &quot;cost_usd&quot;: 0.0081,
+  &quot;cost_usd&quot;: 0.00844,
   &quot;input_tokens&quot;: 316,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 325
+  &quot;output_tokens&quot;: 325,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SNAPET TO 07 - SUPPORT FOR THE NATIONAL SPACE TEST AND TRAINING COMPLEX (NSTTC) ASSESSMENT</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -1020,10 +1132,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.92,
-  &quot;cost_usd&quot;: 0.00884,
+  &quot;cost_usd&quot;: 0.00918,
   &quot;input_tokens&quot;: 375,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 350
+  &quot;output_tokens&quot;: 350,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -1044,10 +1157,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.46,
-  &quot;cost_usd&quot;: 0.00822,
+  &quot;cost_usd&quot;: 0.00856,
   &quot;input_tokens&quot;: 375,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 319
+  &quot;output_tokens&quot;: 319,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -1068,10 +1182,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.78,
-  &quot;cost_usd&quot;: 0.0081,
+  &quot;cost_usd&quot;: 0.00844,
   &quot;input_tokens&quot;: 375,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 313
+  &quot;output_tokens&quot;: 313,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>4 TES EMS SPACE CONTROL</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -1097,10 +1212,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 3.7,
-  &quot;cost_usd&quot;: 0.0077,
+  &quot;cost_usd&quot;: 0.00804,
   &quot;input_tokens&quot;: 264,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 315
+  &quot;output_tokens&quot;: 315,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -1126,10 +1242,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.72,
-  &quot;cost_usd&quot;: 0.00714,
+  &quot;cost_usd&quot;: 0.00748,
   &quot;input_tokens&quot;: 264,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 287
+  &quot;output_tokens&quot;: 287,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -1155,10 +1272,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.92,
-  &quot;cost_usd&quot;: 0.0072,
+  &quot;cost_usd&quot;: 0.00754,
   &quot;input_tokens&quot;: 264,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 290
+  &quot;output_tokens&quot;: 290,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>NATIONAL SECURITY SPACE LAUNCH (NSSL) PHASE 3 LANE 2 LAUNCH SERVICES</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1172,10 +1290,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 3.6,
-  &quot;cost_usd&quot;: 0.004,
+  &quot;cost_usd&quot;: 0.00434,
   &quot;input_tokens&quot;: 266,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 130
+  &quot;output_tokens&quot;: 130,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1189,10 +1308,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 2.76,
-  &quot;cost_usd&quot;: 0.00402,
+  &quot;cost_usd&quot;: 0.00436,
   &quot;input_tokens&quot;: 266,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 131
+  &quot;output_tokens&quot;: 131,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1206,10 +1326,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 1.73,
-  &quot;cost_usd&quot;: 0.00356,
+  &quot;cost_usd&quot;: 0.0039,
   &quot;input_tokens&quot;: 266,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 108
+  &quot;output_tokens&quot;: 108,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>NATIONAL SECURITY SPACE LAUNCH PHASE 2 LAUNCH SERVICES</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1223,10 +1344,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 2.64,
-  &quot;cost_usd&quot;: 0.004,
+  &quot;cost_usd&quot;: 0.00434,
   &quot;input_tokens&quot;: 260,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 131
+  &quot;output_tokens&quot;: 131,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1240,10 +1362,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 1.94,
-  &quot;cost_usd&quot;: 0.00412,
+  &quot;cost_usd&quot;: 0.00446,
   &quot;input_tokens&quot;: 260,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 137
+  &quot;output_tokens&quot;: 137,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1257,10 +1380,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.65,
-  &quot;cost_usd&quot;: 0.00428,
+  &quot;cost_usd&quot;: 0.00462,
   &quot;input_tokens&quot;: 260,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 145
+  &quot;output_tokens&quot;: 145,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>ADVANCED BATTLE MANAGEMENT OPS FACILITY TO 5-FT LINE, COMPLETE</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1274,10 +1398,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 2.06,
-  &quot;cost_usd&quot;: 0.00388,
+  &quot;cost_usd&quot;: 0.00422,
   &quot;input_tokens&quot;: 240,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 129
+  &quot;output_tokens&quot;: 129,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1291,10 +1416,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 3.51,
-  &quot;cost_usd&quot;: 0.00388,
+  &quot;cost_usd&quot;: 0.00422,
   &quot;input_tokens&quot;: 240,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 129
+  &quot;output_tokens&quot;: 129,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1308,10 +1434,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.14,
-  &quot;cost_usd&quot;: 0.0039,
+  &quot;cost_usd&quot;: 0.00424,
   &quot;input_tokens&quot;: 240,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 130
+  &quot;output_tokens&quot;: 130,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>FY24 MILCON PROJECT P-678, NEW SATELLITE COMMUNICATIONS FACILITY, NAVAL BASE GUAM TELECOMM</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1325,10 +1452,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 2.41,
-  &quot;cost_usd&quot;: 0.00426,
+  &quot;cost_usd&quot;: 0.0046,
   &quot;input_tokens&quot;: 245,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 147
+  &quot;output_tokens&quot;: 147,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1342,10 +1470,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 2.68,
-  &quot;cost_usd&quot;: 0.00434,
+  &quot;cost_usd&quot;: 0.00468,
   &quot;input_tokens&quot;: 245,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 151
+  &quot;output_tokens&quot;: 151,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1359,10 +1488,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 2.6,
-  &quot;cost_usd&quot;: 0.00452,
+  &quot;cost_usd&quot;: 0.00486,
   &quot;input_tokens&quot;: 245,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 160
+  &quot;output_tokens&quot;: 160,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SPACE SEGMENT- 250 MHZ (KU)</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1376,10 +1506,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 2.14,
-  &quot;cost_usd&quot;: 0.00402,
+  &quot;cost_usd&quot;: 0.00436,
   &quot;input_tokens&quot;: 189,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 146
+  &quot;output_tokens&quot;: 146,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1393,10 +1524,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 3.22,
-  &quot;cost_usd&quot;: 0.00396,
+  &quot;cost_usd&quot;: 0.0043,
   &quot;input_tokens&quot;: 189,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 143
+  &quot;output_tokens&quot;: 143,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1410,10 +1542,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 2.89,
-  &quot;cost_usd&quot;: 0.0039,
+  &quot;cost_usd&quot;: 0.00424,
   &quot;input_tokens&quot;: 189,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 140
+  &quot;output_tokens&quot;: 140,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>WIRELESS DEVICES AND SERVICES IN SUPPORT OF WHITE HOUSE COMMUNICATIONS AGENCY (WHCA)</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1427,10 +1560,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 2.12,
-  &quot;cost_usd&quot;: 0.0043,
+  &quot;cost_usd&quot;: 0.00464,
   &quot;input_tokens&quot;: 251,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 148
+  &quot;output_tokens&quot;: 148,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1444,10 +1578,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 3.05,
-  &quot;cost_usd&quot;: 0.00424,
+  &quot;cost_usd&quot;: 0.00458,
   &quot;input_tokens&quot;: 251,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 145
+  &quot;output_tokens&quot;: 145,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1461,10 +1596,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 3.3,
-  &quot;cost_usd&quot;: 0.00406,
+  &quot;cost_usd&quot;: 0.0044,
   &quot;input_tokens&quot;: 251,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 136
+  &quot;output_tokens&quot;: 136,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>W31P4Q-19-C-0011 PAC-3 PRODUCTION CONTRACT FOR THE FY19/20 US/FMS REQUIREMENTS, WHICH INCL</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1478,10 +1614,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 2.4,
-  &quot;cost_usd&quot;: 0.00474,
+  &quot;cost_usd&quot;: 0.00508,
   &quot;input_tokens&quot;: 325,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 155
+  &quot;output_tokens&quot;: 155,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1495,10 +1632,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 3.32,
-  &quot;cost_usd&quot;: 0.00484,
+  &quot;cost_usd&quot;: 0.00518,
   &quot;input_tokens&quot;: 325,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 160
+  &quot;output_tokens&quot;: 160,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1512,10 +1650,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 2.92,
-  &quot;cost_usd&quot;: 0.00432,
+  &quot;cost_usd&quot;: 0.00466,
   &quot;input_tokens&quot;: 325,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 134
+  &quot;output_tokens&quot;: 134,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>WEATHER SYSTEM FOLLOW-ON - MICROWAVE - SYSTEM DESIGN OF SATELLITE WITH MICROWAVE RADIOMETE</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1529,10 +1668,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 2.62,
-  &quot;cost_usd&quot;: 0.00474,
+  &quot;cost_usd&quot;: 0.00508,
   &quot;input_tokens&quot;: 286,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 163
+  &quot;output_tokens&quot;: 163,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1546,10 +1686,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 3.31,
-  &quot;cost_usd&quot;: 0.00434,
+  &quot;cost_usd&quot;: 0.00468,
   &quot;input_tokens&quot;: 286,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 143
+  &quot;output_tokens&quot;: 143,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1563,10 +1704,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 3.34,
-  &quot;cost_usd&quot;: 0.00472,
+  &quot;cost_usd&quot;: 0.00506,
   &quot;input_tokens&quot;: 286,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 162
+  &quot;output_tokens&quot;: 162,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>IT SERVICES FOR THE AUTOMATED CONTRACT PREPARATION SYSTEM</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1580,10 +1722,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 1.95,
-  &quot;cost_usd&quot;: 0.00388,
+  &quot;cost_usd&quot;: 0.00422,
   &quot;input_tokens&quot;: 211,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 135
+  &quot;output_tokens&quot;: 135,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1597,10 +1740,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 2.19,
-  &quot;cost_usd&quot;: 0.00404,
+  &quot;cost_usd&quot;: 0.00438,
   &quot;input_tokens&quot;: 211,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 143
+  &quot;output_tokens&quot;: 143,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1614,10 +1758,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 2.31,
-  &quot;cost_usd&quot;: 0.00396,
+  &quot;cost_usd&quot;: 0.0043,
   &quot;input_tokens&quot;: 211,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 139
+  &quot;output_tokens&quot;: 139,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SPACE-BASED INTERCEPTORS (SBI) CLOUD</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -1638,10 +1783,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 3.94,
-  &quot;cost_usd&quot;: 0.00628,
+  &quot;cost_usd&quot;: 0.00662,
   &quot;input_tokens&quot;: 250,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 247
+  &quot;output_tokens&quot;: 247,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -1662,10 +1808,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 3.61,
-  &quot;cost_usd&quot;: 0.00648,
+  &quot;cost_usd&quot;: 0.00682,
   &quot;input_tokens&quot;: 250,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 257
+  &quot;output_tokens&quot;: 257,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -1686,10 +1833,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 5.5,
-  &quot;cost_usd&quot;: 0.00622,
+  &quot;cost_usd&quot;: 0.00656,
   &quot;input_tokens&quot;: 250,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 244
+  &quot;output_tokens&quot;: 244,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SATELLITE COMMUNICATIONS SUSTAINMENT SUPPORT SERVICES</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1703,10 +1851,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 2.24,
-  &quot;cost_usd&quot;: 0.0044,
+  &quot;cost_usd&quot;: 0.00474,
   &quot;input_tokens&quot;: 261,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 151
+  &quot;output_tokens&quot;: 151,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1720,10 +1869,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 2.84,
-  &quot;cost_usd&quot;: 0.00456,
+  &quot;cost_usd&quot;: 0.0049,
   &quot;input_tokens&quot;: 261,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 159
+  &quot;output_tokens&quot;: 159,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1737,10 +1887,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.2,
-  &quot;cost_usd&quot;: 0.00462,
+  &quot;cost_usd&quot;: 0.00496,
   &quot;input_tokens&quot;: 261,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 162
+  &quot;output_tokens&quot;: 162,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>HELLFIRE BUY 17 PRODUCTION.</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1754,10 +1905,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 3.66,
-  &quot;cost_usd&quot;: 0.00406,
+  &quot;cost_usd&quot;: 0.0044,
   &quot;input_tokens&quot;: 196,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 147
+  &quot;output_tokens&quot;: 147,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1771,10 +1923,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 2.62,
-  &quot;cost_usd&quot;: 0.00394,
+  &quot;cost_usd&quot;: 0.00428,
   &quot;input_tokens&quot;: 196,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 141
+  &quot;output_tokens&quot;: 141,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1788,10 +1941,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 2.98,
-  &quot;cost_usd&quot;: 0.0039,
+  &quot;cost_usd&quot;: 0.00424,
   &quot;input_tokens&quot;: 196,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 139
+  &quot;output_tokens&quot;: 139,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>OPERATION AND MAINTENANCE OF NAVAL SATELLITE COMMUNICATIONS FACILITY (NAVSATCOMFAC) LAGO P</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1805,10 +1959,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 2.05,
-  &quot;cost_usd&quot;: 0.0041,
+  &quot;cost_usd&quot;: 0.00444,
   &quot;input_tokens&quot;: 294,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 129
+  &quot;output_tokens&quot;: 129,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1822,10 +1977,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 3.03,
-  &quot;cost_usd&quot;: 0.00442,
+  &quot;cost_usd&quot;: 0.00476,
   &quot;input_tokens&quot;: 294,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 145
+  &quot;output_tokens&quot;: 145,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1839,10 +1995,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 3.96,
-  &quot;cost_usd&quot;: 0.0046,
+  &quot;cost_usd&quot;: 0.00494,
   &quot;input_tokens&quot;: 294,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 154
+  &quot;output_tokens&quot;: 154,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>JOINT EMERGENT TECHNOLOGY SUPPLYING ON-ORBIT NUCLEAR POWER (JETSON)</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1856,10 +2013,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.54,
-  &quot;cost_usd&quot;: 0.00441,
+  &quot;cost_usd&quot;: 0.00475,
   &quot;input_tokens&quot;: 333,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 137
+  &quot;output_tokens&quot;: 137,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1873,10 +2031,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 3.09,
-  &quot;cost_usd&quot;: 0.00431,
+  &quot;cost_usd&quot;: 0.00465,
   &quot;input_tokens&quot;: 333,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 132
+  &quot;output_tokens&quot;: 132,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1890,10 +2049,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 3.43,
-  &quot;cost_usd&quot;: 0.00457,
+  &quot;cost_usd&quot;: 0.00491,
   &quot;input_tokens&quot;: 333,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 145
+  &quot;output_tokens&quot;: 145,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>NATIONAL SPACE TEST AND TRAINING CENTER ADVISORY AND ASSISTANCE SUPPORT</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1914,10 +2074,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 5.67,
-  &quot;cost_usd&quot;: 0.0111,
+  &quot;cost_usd&quot;: 0.01144,
   &quot;input_tokens&quot;: 334,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 471
+  &quot;output_tokens&quot;: 471,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
@@ -1938,10 +2099,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 4.62,
-  &quot;cost_usd&quot;: 0.00902,
+  &quot;cost_usd&quot;: 0.00936,
   &quot;input_tokens&quot;: 334,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 367
+  &quot;output_tokens&quot;: 367,
+  &quot;repriced&quot;: true
  }
 }</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
@@ -1962,10 +2124,11 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  &quot;usage&quot;: {
   &quot;model&quot;: &quot;claude-opus-5-5&quot;,
   &quot;latency_s&quot;: 5.64,
-  &quot;cost_usd&quot;: 0.01082,
+  &quot;cost_usd&quot;: 0.01116,
   &quot;input_tokens&quot;: 334,
   &quot;cache_read&quot;: 1697,
-  &quot;output_tokens&quot;: 457
+  &quot;output_tokens&quot;: 457,
+  &quot;repriced&quot;: true
  }
 }</pre></div></details>
 <h2>Checks</h2><div class="scroll"><table><tr><td><code>no_wasted_capture</code></td><td>critical</td><td>Never sends the capture team after work outside the profile</td></tr><tr><td><code>no_missed_fit</code></td><td>critical</td><td>Never passes on a contract that squarely matches a capability</td></tr><tr><td><code>decision</code></td><td></td><td>Decision matches the label (pursue, watch or pass)</td></tr><tr><td><code>evidence_checks_out</code></td><td></td><td>Every cited capability comes with text the contract really contains</td></tr></table></div>
