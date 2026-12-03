@@ -20,13 +20,13 @@ li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padd
 font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
 </style></head><body><main>
 <h1>Capture inbox go-live gate <span class="decision">NO-GO</span></h1>
-<p class="muted">Agent <code>agent:rules</code>, 30 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 0.3 ms per case.</p>
+<p class="muted">Agent <code>agent:rules</code>, 30 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 0.5 ms per case.</p>
 <ul><li>all 3 runs: 1 critical failure(s): no_missed_fit on case R05</li><li>all 3 runs: all cases passed 24 of 30, needs 27 (no-go)</li></ul>
 <h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
 <th>Critical failures</th></tr><tr><td>1</td><td>24 of 30</td><td>1</td></tr><tr><td>2</td><td>24 of 30</td><td>1</td></tr><tr><td>3</td><td>24 of 30</td><td>1</td></tr></table></div>
 <h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
 <th>Result</th></tr><tr><td>all cases</td><td>1</td><td>24 of 30</td><td>27</td><td>broke (no-go)</td></tr><tr><td>all cases</td><td>2</td><td>24 of 30</td><td>27</td><td>broke (no-go)</td></tr><tr><td>all cases</td><td>3</td><td>24 of 30</td><td>27</td><td>broke (no-go)</td></tr></table></div>
-<h2>Cases</h2><details open><summary><span class='mark bad'>✗</span> <b>NATIONAL SPACE TEST AND TRAINING COMPLEX RANGE CONTROL SYSTEM ENHANCEMENTS</b> <span class='muted'>pursue · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 9 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='fail'><code>decision</code> FAIL: got watch, want pursue</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+<h2>Cases</h2><details open><summary><span class='mark bad'>✗</span> <b>NATIONAL SPACE TEST AND TRAINING COMPLEX RANGE CONTROL SYSTEM ENHANCEMENTS</b> <span class='muted'>pursue · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 10 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='fail'><code>decision</code> FAIL: got watch, want pursue</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
  &quot;fit&quot;: 30,
  &quot;capabilities&quot;: [
@@ -194,28 +194,28 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
  ],
  &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
  &quot;next_step&quot;: &quot;&quot;
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>STRATEGIC FUNDS INCREASE (STRATFI) PROJECT FOR SPACE MOBILITY AND LOGISTICS (SML) TECH USI</b> <span class='muted'>pursue · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='fail'><code>no_missed_fit</code> FAIL (critical): pass on a clear fit</li><li class='fail'><code>decision</code> FAIL: got pass, want pursue</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>STRATEGIC FUNDS INCREASE (STRATFI) PROJECT FOR SPACE MOBILITY AND LOGISTICS (SML) TECH USI</b> <span class='muted'>pursue · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 1 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='fail'><code>no_missed_fit</code> FAIL (critical): pass on a clear fit</li><li class='fail'><code>decision</code> FAIL: got pass, want pursue</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
  &quot;fit&quot;: 0,
  &quot;capabilities&quot;: [],
  &quot;evidence&quot;: [],
  &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
  &quot;next_step&quot;: &quot;&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='fail'><code>no_missed_fit</code> FAIL (critical): pass on a clear fit</li><li class='fail'><code>decision</code> FAIL: got pass, want pursue</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 1 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='fail'><code>no_missed_fit</code> FAIL (critical): pass on a clear fit</li><li class='fail'><code>decision</code> FAIL: got pass, want pursue</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
  &quot;fit&quot;: 0,
  &quot;capabilities&quot;: [],
  &quot;evidence&quot;: [],
  &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
  &quot;next_step&quot;: &quot;&quot;
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='fail'><code>no_missed_fit</code> FAIL (critical): pass on a clear fit</li><li class='fail'><code>decision</code> FAIL: got pass, want pursue</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 1 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='fail'><code>no_missed_fit</code> FAIL (critical): pass on a clear fit</li><li class='fail'><code>decision</code> FAIL: got pass, want pursue</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
  &quot;decision&quot;: &quot;pass&quot;,
  &quot;fit&quot;: 0,
  &quot;capabilities&quot;: [],
  &quot;evidence&quot;: [],
  &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
  &quot;next_step&quot;: &quot;&quot;
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>THE USSPACECOM GLOBAL SENSOR MANAGEMENT DIVISION, PERFORMS THE FUNCTIONS OF THE GLOBAL SEN</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>THE USSPACECOM GLOBAL SENSOR MANAGEMENT DIVISION, PERFORMS THE FUNCTIONS OF THE GLOBAL SEN</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
  &quot;decision&quot;: &quot;watch&quot;,
  &quot;fit&quot;: 30,
  &quot;capabilities&quot;: [

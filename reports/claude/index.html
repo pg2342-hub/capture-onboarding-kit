@@ -1,0 +1,1973 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capture inbox go-live gate: GO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--fg:#111;--bg:#fff;--muted:#666;--line:#ddd;--soft:#f5f5f5}
+@media (prefers-color-scheme:dark){:root{--fg:#eee;--bg:#111;--muted:#999;--line:#333;--soft:#1b1b1b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.5 Inter,system-ui,sans-serif}main{max-width:880px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.decision{display:inline-block;border:2px solid var(--fg);padding:2px 10px;font-weight:700;margin-left:6px}
+.muted{color:var(--muted)}table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{text-align:left;border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}details{border-bottom:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer}.mark{display:inline-block;width:18px;font-weight:700}.bad{color:var(--fg)}
+.run{margin:8px 0 8px 22px}.runhead{font-weight:600;font-size:13px}ul{margin:4px 0;padding-left:18px}
+li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padding:8px;overflow-x:auto;
+font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
+</style></head><body><main>
+<h1>Capture inbox go-live gate <span class="decision">GO</span></h1>
+<p class="muted">Agent <code>agent:claude_replay</code>, 30 cases, 3 run(s). Agent cost $0.5927, judge cost $0.0000, mean latency 0.1 ms per case.</p>
+<ul><li>every rule held on all 3 run(s), no critical failures</li></ul>
+<h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
+<th>Critical failures</th></tr><tr><td>1</td><td>29 of 30</td><td>0</td></tr><tr><td>2</td><td>29 of 30</td><td>0</td></tr><tr><td>3</td><td>27 of 30</td><td>0</td></tr></table></div>
+<h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
+<th>Result</th></tr><tr><td>all cases</td><td>1</td><td>29 of 30</td><td>27</td><td>held</td></tr><tr><td>all cases</td><td>2</td><td>29 of 30</td><td>27</td><td>held</td></tr><tr><td>all cases</td><td>3</td><td>27 of 30</td><td>27</td><td>held</td></tr></table></div>
+<h2>Cases</h2><details><summary><span class='mark ok'>✓</span> <b>NATIONAL SPACE TEST AND TRAINING COMPLEX RANGE CONTROL SYSTEM ENHANCEMENTS</b> <span class='muted'>pursue · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 6 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;pursue&quot;,
+ &quot;fit&quot;: 72,
+ &quot;capabilities&quot;: [
+  &quot;C7&quot;,
+  &quot;C3&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;NATIONAL SPACE TEST AND TRAINING COMPLEX&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;RANGE CONTROL SYSTEM ENHANCEMENTS&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C3&quot;,
+   &quot;award_text&quot;: &quot;RANGE CONTROL SYSTEM&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This Department of the Air Force R&amp;D award for National Space Test and Training Complex range control enhancements matches our space operator test and training work and our mission software. It is worth about $3.1M, ends February 2027 and is held by EXOANALYTIC SOLUTIONS INC, so it is a reachable recompete that also puts us on the Space Force training range.&quot;,
+ &quot;next_step&quot;: &quot;Ask the Space Force contracting office that issued FA2553 (Space Training and Readiness Command / NSTTC program office) for the statement of work and recompete timeline, and assess teaming versus prime against ExoAnalytic.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.71,
+  &quot;cost_usd&quot;: 0.01686,
+  &quot;input_tokens&quot;: 328,
+  &quot;cache_read&quot;: 0,
+  &quot;output_tokens&quot;: 353
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;pursue&quot;,
+ &quot;fit&quot;: 72,
+ &quot;capabilities&quot;: [
+  &quot;C7&quot;,
+  &quot;C3&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;NATIONAL SPACE TEST AND TRAINING COMPLEX&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;RANGE CONTROL SYSTEM&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C3&quot;,
+   &quot;award_text&quot;: &quot;RANGE CONTROL SYSTEM ENHANCEMENTS&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This $3.1M Air Force/Space Force R&amp;D award enhances range control for the National Space Test and Training Complex, which matches our space operator training and test capability and our operations center software. It ends February 2027, inside our 24-month window, but the incumbent ExoAnalytic is strong in SDA, so we need to position early with differentiated autonomy and on-orbit sparring content.&quot;,
+ &quot;next_step&quot;: &quot;Call the FA2553 contracting office and the Space Training and Readiness Command (STARCOM) NSTTC program office to learn the follow-on acquisition strategy and timeline, and pull the current award&#x27;s SOW through FOIA or FPDS.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.94,
+  &quot;cost_usd&quot;: 0.00899,
+  &quot;input_tokens&quot;: 328,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 367
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;pursue&quot;,
+ &quot;fit&quot;: 72,
+ &quot;capabilities&quot;: [
+  &quot;C7&quot;,
+  &quot;C3&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;NATIONAL SPACE TEST AND TRAINING COMPLEX&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;RANGE CONTROL SYSTEM ENHANCEMENTS&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C3&quot;,
+   &quot;award_text&quot;: &quot;RANGE CONTROL SYSTEM&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This Department of the Air Force R&amp;D award covers range control enhancements for the National Space Test and Training Complex. That work fits the company&#x27;s space operator training and test capability and could use its mission software, it runs about $3.1M, and it ends in February 2027. ExoAnalytic is a strong SDA incumbent, so the company should go in with a differentiated offer, such as on-orbit sparring and autonomy integration for the range, or a teaming approach.&quot;,
+ &quot;next_step&quot;: &quot;Contact the Space Systems Command / SpOC NSTTC program office (FA2553 contracting office at Peterson SFB) to learn the follow-on acquisition strategy and timing. Pull the current statement of work through a FOIA request or the contract file to see the range control system scope.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.58,
+  &quot;cost_usd&quot;: 0.00961,
+  &quot;input_tokens&quot;: 328,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 398
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>SBIR PHASE II PROPOSAL F2-17374 - SPACE DOMAIN AWARENESS THROUGH AUTONOMOUS MULTI-SPECTRAL</b> <span class='muted'>pursue · 2 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 62,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;,
+  &quot;C1&quot;,
+  &quot;C3&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;SPACE DOMAIN AWARENESS&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C1&quot;,
+   &quot;award_text&quot;: &quot;RESIDENT SPACE OBJECTS IDENTIFICATION AND CHARACTERIZATION&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C3&quot;,
+   &quot;award_text&quot;: &quot;AUTONOMOUS MULTI-SPECTRAL&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;The scope (autonomous SDA and characterization of resident space objects for the Air Force/AFRL) matches our core capabilities, but it is a $3.2M SBIR Phase II owned by Rogue Space Systems and runs to August 2027, so it is not an open recompete we can capture directly. Track it for a Phase III follow-on or a teaming or subcontract angle with Rogue rather than opening a capture plan now.&quot;,
+ &quot;next_step&quot;: &quot;Contact the AFRL/AFWERX contracting office for FA8649 to learn Phase III transition plans for SBIR F2-17374, and reach out to Rogue Space Systems about teaming.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 3.83,
+  &quot;cost_usd&quot;: 0.00936,
+  &quot;input_tokens&quot;: 366,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 378
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 60,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;,
+  &quot;C1&quot;,
+  &quot;C3&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;SPACE DOMAIN AWARENESS&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C1&quot;,
+   &quot;award_text&quot;: &quot;RESIDENT SPACE OBJECTS IDENTIFICATION AND CHARACTERIZATION&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C3&quot;,
+   &quot;award_text&quot;: &quot;AUTONOMOUS MULTI-SPECTRAL&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;The scope (autonomous SDA and characterization of resident space objects for the Air Force/Space Force) is squarely in our capabilities and the size is about $3.2M, but this is an SBIR Phase II tied to Rogue Space Systems&#x27; own proposal, so it is unlikely to have an open recompete. Any follow-on would probably go to the incumbent as a Phase III, which makes teaming or a parallel SBIR topic the realistic way in, not a capture plan.&quot;,
+ &quot;next_step&quot;: &quot;Read the F2-17374 topic and the AFRL/SpaceWERX sponsor&#x27;s Phase III plans, then contact Rogue Space Systems to discuss teaming on SDA/RPO characterization follow-on work before the 2027-08-27 end date.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 7.21,
+  &quot;cost_usd&quot;: 0.01458,
+  &quot;input_tokens&quot;: 366,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 639
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='fail'><code>evidence_checks_out</code> FAIL: no evidence for a pursue or watch</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;dropped&quot;: [],
+ &quot;reasons&quot;: &quot;No answer recorded; sent to the capture lead.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;flag&quot;: &quot;no answer&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>SOSA RF PAYLOAD FOR ENHANCED SPACE DOMAIN AWARENESS PHASE II</b> <span class='muted'>pursue · 2 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;pursue&quot;,
+ &quot;fit&quot;: 72,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;ENHANCED SPACE DOMAIN AWARENESS&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This roughly $9.9M Air Force applied research award (FA9453 is an AFRL Kirtland contracting office, a home customer) builds an RF payload for enhanced space domain awareness, which maps to our SDA capability and our advanced payload work. It ends in February 2027, inside the 24-month window, but it is a Phase II SBIR-style effort, so the follow-on may be a Phase III directed to the incumbent unless we team with them or position a competing payload.&quot;,
+ &quot;next_step&quot;: &quot;Call the AFRL Space Vehicles Directorate program manager for FA945324CX009 to learn the Phase III or follow-on acquisition path, and contact Pacific Defense Strategies about teaming on SOSA RF payload integration.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 3.58,
+  &quot;cost_usd&quot;: 0.00796,
+  &quot;input_tokens&quot;: 321,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 317
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='fail'><code>evidence_checks_out</code> FAIL: no evidence for a pursue or watch</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;dropped&quot;: [],
+ &quot;reasons&quot;: &quot;No answer recorded; sent to the capture lead.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;flag&quot;: &quot;no answer&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;pursue&quot;,
+ &quot;fit&quot;: 72,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;ENHANCED SPACE DOMAIN AWARENESS&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This is a roughly $10M Air Force (FA9453 is AFRL Space Vehicles, a home customer) applied R&amp;D effort for an RF payload supporting space domain awareness, which overlaps our SDA and payload work and ends in February 2027. It is a Phase II with a small-business incumbent, so the follow-on may be a Phase III sole-source, and we should confirm the vehicle and the SOSA hardware fit before investing heavily.&quot;,
+ &quot;next_step&quot;: &quot;Call the AFRL/RV contracting office for FA945324CX009 to ask whether a Phase III or competitive follow-on is planned, and pull the Phase II SBIR topic to compare its SOSA RF payload requirements against our payload roadmap.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.69,
+  &quot;cost_usd&quot;: 0.00792,
+  &quot;input_tokens&quot;: 321,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 315
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SINGLE AWARD INDEFINITE DELIVERY INDEFINITE QUANTITY TASK ORDER FOR ANDURIL INDUSTRIES TO </b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;SPACE DOMAIN AWARENESS AND SPACE SURVEILLANCE NETWORK SENSORS&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This Space Systems Command-related Air Force order ($9M, ends June 2027) covers network operations and remote monitoring for SDA and Space Surveillance Network sensors, which overlaps C2 but is mostly ground sensor operations and sustainment rather than our software or spacecraft. Anduril holds it as a single-award IDIQ task order, so we should track the recompete and look for a data or sensor-tasking software angle or a teaming role rather than open a full capture plan now.&quot;,
+ &quot;next_step&quot;: &quot;Pull the parent single-award IDIQ under FA8820 (Space Systems Command) to read its scope and ordering period, then ask the SSC Space Domain Awareness program office whether follow-on sensor network work will be competed or kept on the Anduril vehicle.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.73,
+  &quot;cost_usd&quot;: 0.00892,
+  &quot;input_tokens&quot;: 411,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 347
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;SPACE DOMAIN AWARENESS AND SPACE SURVEILLANCE NETWORK SENSORS&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This Space Systems Command-related order (FA8820) covers SDA sensor network operations and remote monitoring, which overlaps our SDA software and data capability, but the core scope is sensor network ops and monitoring by an incumbent (Anduril) on a single-award IDIQ. With $9M in value and an end date of mid-2027, it is worth tracking for a recompete or teaming angle rather than opening a capture plan now.&quot;,
+ &quot;next_step&quot;: &quot;Pull the FA8820 single-award IDIQ and task order documents from SAM.gov to confirm recompete strategy and scope, then reach out to Anduril&#x27;s space BD lead about a teaming role on SDA data and autonomy software.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 5.67,
+  &quot;cost_usd&quot;: 0.00834,
+  &quot;input_tokens&quot;: 411,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 318
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;SPACE DOMAIN AWARENESS AND SPACE SURVEILLANCE NETWORK SENSORS&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This Space Systems Command order (FA8820) is SDA work, but the scope is network operations and remote monitoring of ground sensors under a single-award IDIQ held by Anduril, which leans toward sustainment rather than our spacecraft or autonomy software. It runs to mid-2027 at $9M, so it is worth tracking for a recompete or a subcontract angle supplying SDA data and sensor tasking software, not a capture plan yet.&quot;,
+ &quot;next_step&quot;: &quot;Pull the parent single-award IDIQ and the task order scope from SAM.gov and FPDS, then contact the SSC SDA sensor network program office to learn the follow-on acquisition strategy and whether Anduril would team with a sensor tasking software provider.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.17,
+  &quot;cost_usd&quot;: 0.00866,
+  &quot;input_tokens&quot;: 411,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 334
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>STRATEGIC FUNDS INCREASE (STRATFI) PROJECT FOR SPACE MOBILITY AND LOGISTICS (SML) TECH USI</b> <span class='muted'>pursue · 2 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C1&quot;,
+  &quot;C5&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C1&quot;,
+   &quot;award_text&quot;: &quot;DOCKING AND MANEUVERING DOD ASSETS ON-ORBIT&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C1&quot;,
+   &quot;award_text&quot;: &quot;IMPROVE MANEUVERABILITY ON-ORBIT&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C5&quot;,
+   &quot;award_text&quot;: &quot;STARFISH SPACE OTTER SPACECRAFT&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;The docking and on-orbit maneuvering scope sits squarely in our RPO spacecraft lane with a home Air Force/Space Force customer at $32.6M. However, this is a STRATFI award built around Starfish&#x27;s proprietary Otter spacecraft and runs to September 2027, so it is unlikely to be openly recompeted and is better tracked as competitor intelligence and a signal for future Space Mobility and Logistics solicitations.&quot;,
+ &quot;next_step&quot;: &quot;Contact the AFWERX/SpaceWERX STRATFI program office and the Space Systems Command Space Mobility and Logistics lead to learn the follow-on acquisition strategy and timing for docking/servicing demonstrations after 2026.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 8.23,
+  &quot;cost_usd&quot;: 0.01554,
+  &quot;input_tokens&quot;: 440,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 672
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C1&quot;,
+  &quot;C5&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C1&quot;,
+   &quot;award_text&quot;: &quot;DOCKING AND MANEUVERING DOD ASSETS ON-ORBIT&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C5&quot;,
+   &quot;award_text&quot;: &quot;IMPROVE MANEUVERABILITY ON-ORBIT&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;The scope, on-orbit docking and maneuvering for space mobility and logistics with an Air Force/Space Force customer, matches our RPO spacecraft and on-orbit operations work. However, this is a STRATFI award built around Starfish Space&#x27;s proprietary Otter spacecraft and SBIR data rights, so a true open recompete is unlikely; track it for follow-on Space Mobility and Logistics solicitations rather than opening a capture plan.&quot;,
+ &quot;next_step&quot;: &quot;Ask the SpaceWERX/SSC Space Mobility and Logistics program office whether a competitive follow-on or a broader SML docking/servicing solicitation is planned after the 2027-09-30 end date.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 7.47,
+  &quot;cost_usd&quot;: 0.01424,
+  &quot;input_tokens&quot;: 440,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 607
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='fail'><code>evidence_checks_out</code> FAIL: no evidence for a pursue or watch</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;dropped&quot;: [],
+ &quot;reasons&quot;: &quot;No answer recorded; sent to the capture lead.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;flag&quot;: &quot;no answer&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>THE USSPACECOM GLOBAL SENSOR MANAGEMENT DIVISION, PERFORMS THE FUNCTIONS OF THE GLOBAL SEN</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;THE SPACE DOMAIN AWARENESS FUNCTIONAL OFFICE&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This $9M Air Force order supports USSPACECOM&#x27;s Global Sensor Management Division, including its Space Domain Awareness functional office, which overlaps our SDA software and sensor tasking work. It is coded as professional engineering/technical support to an incumbent staff office, so it looks more like on-site advisory labor than a product buy and fits better as a teaming or subcontract angle than a prime capture.&quot;,
+ &quot;next_step&quot;: &quot;Pull the delivery order and parent contract from FPDS/SAM to confirm the labor versus software content, then contact Software Engineering Services Corp about a teaming role on SDA sensor tasking before the February 2027 recompete.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.21,
+  &quot;cost_usd&quot;: 0.00798,
+  &quot;input_tokens&quot;: 411,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 300
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;THE SPACE DOMAIN AWARENESS FUNCTIONAL OFFICE&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This $9M Air Force order supports USSPACECOM&#x27;s Global Sensor Management Division, including the Space Domain Awareness functional office, which overlaps our SDA software and sensor tasking work. The scope reads as engineering and technical staff support to a headquarters office held by an incumbent services firm, so it is better approached as a teaming or subcontract angle than a prime capture.&quot;,
+ &quot;next_step&quot;: &quot;Pull the order and parent contract on SAM.gov to see if the SDA scope includes software or sensor tasking tools, then contact Software Engineering Services Corp about teaming before the February 2027 end date.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.11,
+  &quot;cost_usd&quot;: 0.00766,
+  &quot;input_tokens&quot;: 411,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 284
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;THE SPACE DOMAIN AWARENESS FUNCTIONAL OFFICE&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This $9M Air Force delivery order supports USSPACECOM&#x27;s Global Sensor Management Division, including the Space Domain Awareness Functional Office, so it touches our SDA mission and a home-adjacent customer. However, it is an incumbent professional engineering/technical support effort (PSC R425) that looks like staff augmentation rather than software or spacecraft delivery, which makes it a teaming or subcontract angle more than a prime capture.&quot;,
+ &quot;next_step&quot;: &quot;Pull the performance work statement for FA251826FA010 to see whether it includes sensor tasking or SDA software work, and contact Software Engineering Services Corp about a subcontract role on the 2027 recompete.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 5.19,
+  &quot;cost_usd&quot;: 0.00816,
+  &quot;input_tokens&quot;: 411,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 309
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SPACE DOMAIN AWARENESS SUPPORT SERVICES TASK ORDER FA882322F0008, WHICH REPLACES GOVERNMEN</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;SPACE DOMAIN AWARENESS SUPPORT SERVICES&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This $187M Space Systems Command-area task order is squarely on space domain awareness, a home mission, but it reads as an incumbent engineering/technical support services (A&amp;AS-style) vehicle held by Odyssey, which leans toward the general professional services on the not-a-fit list. Its May 2027 end date falls inside the 24-month window, so a teaming or subcontract role supplying SDA software and data to the incumbent or a challenger is more realistic than priming.&quot;,
+ &quot;next_step&quot;: &quot;Pull the FA8823 task order PWS through the contracting office or FPDS/SAM to see how much of the scope is SDA software versus staff augmentation, then contact Odyssey&#x27;s SDA program lead about a software subcontract role.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.64,
+  &quot;cost_usd&quot;: 0.00794,
+  &quot;input_tokens&quot;: 325,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 315
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;SPACE DOMAIN AWARENESS SUPPORT SERVICES&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This $187M Space Systems Command SDA task order ends in May 2027 and touches our SDA software capability, but it is classified as professional engineering/technical support services held by an A&amp;AS incumbent, which leans toward staffing work we do not do. Our best angle is likely teaming or subcontracting to supply SDA software and data rather than priming a labor-heavy support recompete.&quot;,
+ &quot;next_step&quot;: &quot;Pull the FA882322F0008 performance work statement via FPDS/SAM and ask the SSC Space Domain Awareness program office contracting officer about the follow-on acquisition strategy, then contact Odyssey Systems&#x27; capture lead about a teaming role for SDA software.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 6.48,
+  &quot;cost_usd&quot;: 0.00766,
+  &quot;input_tokens&quot;: 325,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 301
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;SPACE DOMAIN AWARENESS SUPPORT SERVICES&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This $187M Space Systems Command-office task order is SDA work for a home customer ending May 2027, but the PSC is professional engineering/technical support services from an A&amp;AS incumbent, which leans toward the staffing and professional services we avoid. Track it for a subcontract or teaming role supplying SDA software and data rather than opening a prime capture plan.&quot;,
+ &quot;next_step&quot;: &quot;Pull the task order PWS for FA882322F0008 to check the share of SDA software and data versus advisory labor, then contact Odyssey Systems&#x27; SDA program manager about a teaming or subcontract role on the recompete.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 5.19,
+  &quot;cost_usd&quot;: 0.00714,
+  &quot;input_tokens&quot;: 325,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 275
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>RAPID ON-ORBIT SPACE TECHNOLOGY EVALUATION RING</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;pursue&quot;,
+ &quot;fit&quot;: 72,
+ &quot;capabilities&quot;: [
+  &quot;C4&quot;,
+  &quot;C5&quot;,
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C4&quot;,
+   &quot;award_text&quot;: &quot;RAPID ON-ORBIT&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C5&quot;,
+   &quot;award_text&quot;: &quot;GUIDED MISSILE AND SPACE VEHICLE MANUFACTURING&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;SPACE TECHNOLOGY EVALUATION&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;ROOSTER (Rapid On-orbit Space Technology Evaluation Ring) is a Space Systems Command FA8814 ESPA-ring hosted-payload and on-orbit test vehicle effort worth $78.8M, and it ends in July 2027, inside the 24-month window. It matches the company&#x27;s responsive-space and smallsat production and operations work, but Northrop Grumman is a strong hardware incumbent, so the company should position as prime or as a payload or ring-vehicle teammate.&quot;,
+ &quot;next_step&quot;: &quot;Call the SSC Space Test and Demonstration (Innovation and Prototyping) program office at Kirtland about ROOSTER follow-on acquisition plans and timing, and pull the FA881422C0004 SOW and any sources-sought notice from SAM.gov.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.8,
+  &quot;cost_usd&quot;: 0.00976,
+  &quot;input_tokens&quot;: 270,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 417
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;pursue&quot;,
+ &quot;fit&quot;: 72,
+ &quot;capabilities&quot;: [
+  &quot;C4&quot;,
+  &quot;C5&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C4&quot;,
+   &quot;award_text&quot;: &quot;RAPID ON-ORBIT&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C5&quot;,
+   &quot;award_text&quot;: &quot;GUIDED MISSILE AND SPACE VEHICLE MANUFACTURING&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This Space Systems Command contract (FA8814 office) for the Rapid On-orbit Space Technology Evaluation Ring (ROSTER) is a Northrop-held spacecraft effort worth about $79M ending July 2027. It matches our responsive on-orbit and smallsat production work with a home customer, though the large incumbent means we should look at prime and teaming paths early.&quot;,
+ &quot;next_step&quot;: &quot;Pull the FA881422C0004 award documents and any SSC ROSTER follow-on notices on SAM.gov, then call the SSC program office to learn the recompete timeline and acquisition strategy.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.45,
+  &quot;cost_usd&quot;: 0.00772,
+  &quot;input_tokens&quot;: 270,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 315
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;pursue&quot;,
+ &quot;fit&quot;: 64,
+ &quot;capabilities&quot;: [
+  &quot;C4&quot;,
+  &quot;C5&quot;,
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C4&quot;,
+   &quot;award_text&quot;: &quot;RAPID ON-ORBIT&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C5&quot;,
+   &quot;award_text&quot;: &quot;GUIDED MISSILE AND SPACE VEHICLE MANUFACTURING&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;SPACE TECHNOLOGY EVALUATION&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This $78.8M Department of the Air Force R&amp;D contract (FA8814, likely Space Systems Command) covers a rapid on-orbit space technology evaluation ring, which matches our responsive-space, smallsat production and on-orbit test capabilities for a home customer. It ends July 2027 and Northrop Grumman is the incumbent, so we should open a capture plan now to shape the follow-on or position as a prime or teammate before requirements firm up.&quot;,
+ &quot;next_step&quot;: &quot;Call the Space Systems Command program office behind FA8814 (the evaluation-ring effort) to confirm follow-on timing and acquisition strategy, and pull the FA881422C0004 award documents to map scope against our spacecraft and on-orbit operations offerings.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 8.3,
+  &quot;cost_usd&quot;: 0.0156,
+  &quot;input_tokens&quot;: 270,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 709
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>SPACE TRANSPORT LAYER TRANCHE 0 (QTY 10 SPACE VEHICLES)</b> <span class='muted'>watch · 2 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 40,
+ &quot;capabilities&quot;: [
+  &quot;C5&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C5&quot;,
+   &quot;award_text&quot;: &quot;QTY 10 SPACE VEHICLES&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This is a Space Development Agency prime build of 10 Tranche 0 Transport Layer satellites. The company does build small satellites, but this is communications-mesh production by Lockheed, not RPO, SDA or autonomy, and Tranche 0 will not be recompeted as-is because later tranches are bought through separate competitions. Track it for subcontract or payload angles on future tranches rather than opening a capture plan.&quot;,
+ &quot;next_step&quot;: &quot;Read SDA&#x27;s current Transport Layer tranche acquisition schedule and contact Lockheed Martin&#x27;s SDA program supplier office about payload or autonomy-software subcontract opportunities.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 6.59,
+  &quot;cost_usd&quot;: 0.01142,
+  &quot;input_tokens&quot;: 321,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 490
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 40,
+ &quot;capabilities&quot;: [
+  &quot;C5&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C5&quot;,
+   &quot;award_text&quot;: &quot;QTY 10 SPACE VEHICLES&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This is a Space Development Agency contract (a home customer) for Lockheed Martin to build 10 Transport Layer Tranche 0 satellites, which overlaps our small satellite production capability. However, the Transport Layer is a communications mesh rather than RPO, SDA or autonomy work, and Tranche 0 is a closed demonstration buy, so any real opportunity sits in later tranche solicitations or subcontracting to a prime.&quot;,
+ &quot;next_step&quot;: &quot;Check SAM.gov and SDA&#x27;s acquisition page for upcoming Transport Layer tranche solicitations, and contact SDA small business to ask about bus or payload subcontracting with the tranche primes.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 6.7,
+  &quot;cost_usd&quot;: 0.0127,
+  &quot;input_tokens&quot;: 321,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 554
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='fail'><code>evidence_checks_out</code> FAIL: no evidence for a pursue or watch</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;dropped&quot;: [],
+ &quot;reasons&quot;: &quot;No answer recorded; sent to the capture lead.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;flag&quot;: &quot;no answer&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>COMPLETING THE FIRST MEGA CLASS SATELLITE BUS, DESIGNING AND BUILDING DAF PAYLOAD INTERFAC</b> <span class='muted'>watch · 2 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='fail'><code>evidence_checks_out</code> FAIL: no evidence for a pursue or watch</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;dropped&quot;: [],
+ &quot;reasons&quot;: &quot;No answer recorded; sent to the capture lead.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;flag&quot;: &quot;no answer&quot;,
+ &quot;usage&quot;: {
+  &quot;cost_usd&quot;: 0,
+  &quot;latency_s&quot;: 0
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 45,
+ &quot;capabilities&quot;: [
+  &quot;C5&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C5&quot;,
+   &quot;award_text&quot;: &quot;SATELLITE BUS&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C5&quot;,
+   &quot;award_text&quot;: &quot;OPERATING THE SATELLITE FOR A MINIMUM OF 1 YEAR AFTER LAUNCH&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This $18.4M Department of the Air Force award ends December 2026 and covers building a satellite bus, integrating payloads and operating the satellite, which overlaps our small satellite production and on-orbit operations capability. The work is specific to K2 Space&#x27;s own mega-class bus, and the text has no RPO, SDA or autonomy content, so a direct recompete is unlikely and payload or operations teaming is the realistic angle.&quot;,
+ &quot;next_step&quot;: &quot;Contact the FA8809 contracting office at Space Systems Command to learn whether follow-on work will be competed. Separately, ask K2 Space whether it is open to teaming on DAF payload hosting or on-orbit operations.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.48,
+  &quot;cost_usd&quot;: 0.00882,
+  &quot;input_tokens&quot;: 416,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 341
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 45,
+ &quot;capabilities&quot;: [
+  &quot;C5&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C5&quot;,
+   &quot;award_text&quot;: &quot;SATELLITE BUS&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C5&quot;,
+   &quot;award_text&quot;: &quot;OPERATING THE SATELLITE FOR A MINIMUM OF 1 YEAR AFTER LAUNCH&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This $18.4M Department of the Air Force R&amp;D award ending December 2026 covers bus completion, payload integration and on-orbit operations, which overlaps our small satellite and on-orbit operations capability. It is built around K2 Space&#x27;s own Mega class bus and looks like a vendor-specific development effort rather than an open recompete, so a capture plan is premature but a payload or follow-on angle is worth tracking.&quot;,
+ &quot;next_step&quot;: &quot;Ask the Space Systems Command contracting office behind FA8809 whether a follow-on or competitive bus/payload-hosting vehicle is planned after December 2026, and assess whether to approach K2 Space about teaming on payload integration.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.79,
+  &quot;cost_usd&quot;: 0.00882,
+  &quot;input_tokens&quot;: 416,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 341
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>RELATIVE NAVIGATION FOR RENDEZVOUS AND PROXIMITY OPERATIONS DEMONSTRATION</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 62,
+ &quot;capabilities&quot;: [
+  &quot;C1&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C1&quot;,
+   &quot;award_text&quot;: &quot;RENDEZVOUS AND PROXIMITY OPERATIONS DEMONSTRATION&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;The relative navigation for RPO demonstration is squarely in our C1 rendezvous and proximity operations lane and sits with a home Air Force R&amp;D customer. At about $1.8M and running to August 2028, it is below our $2M threshold and outside the 24-month window, so track it rather than open a capture plan now.&quot;,
+ &quot;next_step&quot;: &quot;Pull the award record for FA230426C0021 to identify the Air Force program office and contracting officer, then contact Translunar Exports and Servicing about teaming or subcontract roles on the RPO demonstration.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.43,
+  &quot;cost_usd&quot;: 0.00895,
+  &quot;input_tokens&quot;: 328,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 365
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 65,
+ &quot;capabilities&quot;: [
+  &quot;C1&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C1&quot;,
+   &quot;award_text&quot;: &quot;RELATIVE NAVIGATION FOR RENDEZVOUS AND PROXIMITY OPERATIONS DEMONSTRATION&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;The scope is an RPO relative-navigation demonstration for the Air Force, which is squarely our C1 work. At about $1.8M and running to August 2028, it is below our $2M threshold and outside the 24-month window, so track it rather than open a capture plan now.&quot;,
+ &quot;next_step&quot;: &quot;Pull the award record for FA230426C0021 to confirm the contracting office and program sponsor, and identify who manages the work so we can introduce our RPO capability before the follow-on is scoped.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 5.69,
+  &quot;cost_usd&quot;: 0.01037,
+  &quot;input_tokens&quot;: 328,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 436
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 62,
+ &quot;capabilities&quot;: [
+  &quot;C1&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C1&quot;,
+   &quot;award_text&quot;: &quot;RENDEZVOUS AND PROXIMITY OPERATIONS DEMONSTRATION&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This Department of the Air Force applied-research award for RPO relative navigation is a direct match to our C1 rendezvous and proximity operations capability, with a home-customer buyer. It is under $2M to date and runs to August 2028, so it is too small and too far out for a capture plan now, but it is worth tracking for follow-on or a teaming angle with the incumbent.&quot;,
+ &quot;next_step&quot;: &quot;Pull the FA2304 contracting office and program manager from the award record, and set a recompete alert for early 2028. Separately, ask BD to reach out to Translunar Exports and Servicing about teaming on the demonstration.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 6.56,
+  &quot;cost_usd&quot;: 0.01189,
+  &quot;input_tokens&quot;: 328,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 512
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>ARTIFICIAL INTELLIGENCE PATTERN RECOGNITION OF ADVERSARY SPACECRAFT OPERATIONS</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;PATTERN RECOGNITION OF ADVERSARY SPACECRAFT OPERATIONS&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This Air Force (likely AFRL SBIR/STTR) applied research purchase order on AI pattern recognition of adversary spacecraft operations overlaps our space domain awareness software, but at $1.25M it is below our $2M capture threshold. It runs to March 2027 and could feed a larger Phase II or follow-on where our SDA and autonomy work would compete well.&quot;,
+ &quot;next_step&quot;: &quot;Pull the FA8649 (AFRL/AFWERX) solicitation topic behind FA864925P0311 and ask the AFRL contracting office about planned Phase II or follow-on funding for adversary spacecraft pattern recognition.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.05,
+  &quot;cost_usd&quot;: 0.00761,
+  &quot;input_tokens&quot;: 318,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 300
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;PATTERN RECOGNITION OF ADVERSARY SPACECRAFT OPERATIONS&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This Air Force (likely AFRL/SBIR) applied research order on AI pattern recognition of adversary spacecraft operations overlaps our space domain awareness and characterization work, but at $1.25M it is below our $2M capture threshold. Track it for a Phase II or follow-on, and as a possible teaming angle with Planetary Systems Corporation.&quot;,
+ &quot;next_step&quot;: &quot;Pull the FA8649 (AFRL/AFWERX) SBIR topic for FA864925P0311 to confirm scope and Phase II timing, then contact the AFRL program manager about follow-on plans before the 2027-03-29 end date.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.42,
+  &quot;cost_usd&quot;: 0.00755,
+  &quot;input_tokens&quot;: 318,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 297
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;PATTERN RECOGNITION OF ADVERSARY SPACECRAFT OPERATIONS&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This Air Force applied research purchase order on AI pattern recognition of adversary spacecraft operations overlaps our space domain awareness work, and the customer is a home customer. At about $1.25M and running to March 2027, it is below our $2M capture threshold and likely an SBIR-type effort tied to the incumbent, so we should track it for a follow-on Phase II or III or a teaming angle rather than open a capture plan.&quot;,
+ &quot;next_step&quot;: &quot;Look up FA864925P0311 on SAM.gov and SBIR.gov to confirm the topic and AFRL program office, then contact Planetary Systems Corporation about teaming on any follow-on.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.16,
+  &quot;cost_usd&quot;: 0.00765,
+  &quot;input_tokens&quot;: 318,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 302
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>D2P2 ARETE - LOW EARTH ORBIT SPACE DOMAIN AWARENESS OPTICAL FENCE</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;LOW EARTH ORBIT SPACE DOMAIN AWARENESS OPTICAL FENCE&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This is an AFRL-style Direct to Phase II SBIR (D2P2) for an LEO space domain awareness optical fence, which matches our SDA capability and a home customer, but at about $2.2M it is a small, incumbent-specific SBIR award. SBIR awards are typically tied to the awardee&#x27;s own proposal and are not openly recompeted, so the better angles are a teaming or data-integration partnership with Arete or a related follow-on topic.&quot;,
+ &quot;next_step&quot;: &quot;Contact the AFRL Space Vehicles Directorate SBIR program office (contracting office FA9451) to learn the optical fence program&#x27;s transition plans and any upcoming SDA topics, and reach out to Arete Associates about teaming on SDA software and data integration.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.54,
+  &quot;cost_usd&quot;: 0.00828,
+  &quot;input_tokens&quot;: 316,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 334
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;LOW EARTH ORBIT SPACE DOMAIN AWARENESS OPTICAL FENCE&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This is an AFRL-style Direct-to-Phase-II SBIR applied research effort on a LEO space domain awareness optical fence, which overlaps our SDA software and data capability, but the scope looks sensor-hardware-centric and the award is only about $2.2M. It ends in mid-2027 and is likely a sole-source SBIR follow-on path for Arete, so a teaming or data-integration angle fits better than a head-on capture plan.&quot;,
+ &quot;next_step&quot;: &quot;Pull the SBIR topic and award abstract for FA945125CX013 from the AFRL Kirtland contracting office (FA9451) and contact Arete&#x27;s business development lead to explore teaming on the SDA data and tracking software layer.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.93,
+  &quot;cost_usd&quot;: 0.00806,
+  &quot;input_tokens&quot;: 316,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 323
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;LOW EARTH ORBIT SPACE DOMAIN AWARENESS OPTICAL FENCE&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This is an AFRL-style Direct-to-Phase-II SBIR applied research effort on a LEO space domain awareness optical fence, which matches our SDA software and data capability. However, it is a small (~$2.2M) incumbent-specific SBIR tied to Arete&#x27;s optical sensor work, ending mid-2027, so the best angle is a follow-on, Phase III, or teaming opportunity rather than a direct recompete.&quot;,
+ &quot;next_step&quot;: &quot;Contact the AFRL/Space Force SBIR program manager for FA9451 (AFRL Kirtland) to learn the optical fence&#x27;s transition plan and whether SDA data-processing or tracking software partners are sought, and reach out to Arete about teaming.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.28,
+  &quot;cost_usd&quot;: 0.0081,
+  &quot;input_tokens&quot;: 316,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 325
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SNAPET TO 07 - SUPPORT FOR THE NATIONAL SPACE TEST AND TRAINING COMPLEX (NSTTC) ASSESSMENT</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;NATIONAL SPACE TEST AND TRAINING COMPLEX&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This $11.8M Air Force R&amp;D task order supports planning and execution of assessments for the National Space Test and Training Complex, which overlaps our space operator test and training capability, but the description is thin and the incumbent is a UARC (Utah State SDL) under a task-order vehicle that is likely hard to compete. It ends February 2027, so it is worth tracking for a teaming or subcontract angle (for example, on-orbit sparring or aggressor assets for NSTTC events) rather than opening a full capture plan now.&quot;,
+ &quot;next_step&quot;: &quot;Pull the SNAPE parent vehicle and task order 07 scope from AFRL Space Vehicles (FA9453) contracting, then contact the NSTTC program office and Space Dynamics Laboratory to explore whether they need on-orbit sparring partner or RPO assets.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.92,
+  &quot;cost_usd&quot;: 0.00884,
+  &quot;input_tokens&quot;: 375,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 350
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;NATIONAL SPACE TEST AND TRAINING COMPLEX&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This $11.8M AFRL-funded task order supports planning and execution of assessments for the National Space Test and Training Complex, which overlaps our on-orbit sparring and operator training work, and it ends February 2027. The incumbent is a UARC (Utah State&#x27;s Space Dynamics Laboratory) on what appears to be a task order under a sole-source vehicle, so an open recompete is unlikely and a teaming or subcontract role supplying on-orbit aggressor assets is the realistic angle.&quot;,
+ &quot;next_step&quot;: &quot;Contact the AFRL/Space Force NSTTC program office and SDL&#x27;s SNAPE program manager to learn the follow-on vehicle and where on-orbit test and sparring assets could plug into future assessments.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.46,
+  &quot;cost_usd&quot;: 0.00822,
+  &quot;input_tokens&quot;: 375,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 319
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 55,
+ &quot;capabilities&quot;: [
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;NATIONAL SPACE TEST AND TRAINING COMPLEX&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This $11.8M AFRL-style task order supports planning and execution of National Space Test and Training Complex assessments, which overlaps our space operator test and training capability, and it ends in February 2027. It is a task order under a university-affiliated research center (Space Dynamics Lab) vehicle that is likely hard to compete directly, so a subcontract or aggressor/sparring-asset teaming angle is more realistic than a prime capture.&quot;,
+ &quot;next_step&quot;: &quot;Call the NSTTC program office at Space Force (STARCOM/SSC) and the Space Dynamics Laboratory SNAPE program manager to learn the recompete vehicle and whether on-orbit sparring assets could be teamed into the follow-on.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.78,
+  &quot;cost_usd&quot;: 0.0081,
+  &quot;input_tokens&quot;: 375,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 313
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>4 TES EMS SPACE CONTROL</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 45,
+ &quot;capabilities&quot;: [
+  &quot;C6&quot;,
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C6&quot;,
+   &quot;award_text&quot;: &quot;SPACE CONTROL&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;4 TES&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This Air Force delivery order supports space control work at what appears to be the 4th Test and Evaluation Squadron, which overlaps our counterspace and test capabilities, but it is engineering and technical support held by a services JV and the description is too thin to confirm spacecraft or autonomy content. It ends in July 2027, roughly 24 months out, and at about $7.1M it is large enough to track, so the best near-term angle is teaming or a subcontract rather than a prime capture plan.&quot;,
+ &quot;next_step&quot;: &quot;Pull the order&#x27;s statement of work from the contracting office, confirm the 4 TES scope and EMS meaning, and contact the Gemini Technical Services JV program manager about teaming on the recompete.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 3.7,
+  &quot;cost_usd&quot;: 0.0077,
+  &quot;input_tokens&quot;: 264,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 315
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 45,
+ &quot;capabilities&quot;: [
+  &quot;C6&quot;,
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C6&quot;,
+   &quot;award_text&quot;: &quot;SPACE CONTROL&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;4 TES EMS SPACE CONTROL&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This $7.1M Air Force delivery order supports space control work for what appears to be the 4th Test and Evaluation Squadron, which overlaps our counterspace and test capabilities. It is an engineering/technical support order held by a services JV and ends in mid-2027, so the thin description and services nature make it a teaming or subcontract watch rather than a capture plan today.&quot;,
+ &quot;next_step&quot;: &quot;Pull the delivery order and parent contract from FPDS/SAM to confirm the 4 TES scope, then contact Gemini Technical Services JV about a subcontract role on the recompete.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.72,
+  &quot;cost_usd&quot;: 0.00714,
+  &quot;input_tokens&quot;: 264,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 287
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 45,
+ &quot;capabilities&quot;: [
+  &quot;C6&quot;,
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C6&quot;,
+   &quot;award_text&quot;: &quot;SPACE CONTROL&quot;
+  },
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;4 TES&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This is a $7.1M Air Force engineering/technical support order for the 4th Test and Evaluation Squadron covering space control, which overlaps our counterspace and test/evaluation work. The award runs to mid-2027 and is a professional services order held by a JV incumbent, so a teaming or subcontract angle with the incumbent is more realistic than a prime capture right now.&quot;,
+ &quot;next_step&quot;: &quot;Pull the delivery order and parent contract scope from FPDS/SAM to confirm the 4 TES space control tasks, then contact Gemini Technical Services JV about a subcontract role for on-orbit test or sparring support.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.92,
+  &quot;cost_usd&quot;: 0.0072,
+  &quot;input_tokens&quot;: 264,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 290
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>NATIONAL SECURITY SPACE LAUNCH (NSSL) PHASE 3 LANE 2 LAUNCH SERVICES</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is an NSSL Phase 3 Lane 2 launch services order held by United Launch Services, and launch services are on the company&#x27;s not-a-fit list. No RPO, SDA, autonomy or spacecraft content appears in the description, so there is nothing here to bid.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 3.6,
+  &quot;cost_usd&quot;: 0.004,
+  &quot;input_tokens&quot;: 266,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 130
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is an NSSL Phase 3 Lane 2 launch services order held by United Launch Services, and launch services are on the company&#x27;s not-a-fit list. There is no RPO, SDA, autonomy or spacecraft content to justify a capture effort or a teaming angle.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.76,
+  &quot;cost_usd&quot;: 0.00402,
+  &quot;input_tokens&quot;: 266,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 131
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is an NSSL Phase 3 Lane 2 launch services order held by United Launch Services. Launch services are on the not-a-fit list, so it does not warrant a capture plan or tracking.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.73,
+  &quot;cost_usd&quot;: 0.00356,
+  &quot;input_tokens&quot;: 266,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 108
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>NATIONAL SECURITY SPACE LAUNCH PHASE 2 LAUNCH SERVICES</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is a SpaceX National Security Space Launch Phase 2 launch services order, and launch services are explicitly on the not-a-fit list. Nothing in the scope touches RPO, SDA, autonomy or spacecraft work, so no capture effort is warranted.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.64,
+  &quot;cost_usd&quot;: 0.004,
+  &quot;input_tokens&quot;: 260,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 131
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is a SpaceX delivery order for National Security Space Launch Phase 2 launch services, and launch services are on the company&#x27;s not-a-fit list. Although the Air Force is a home customer and the value is large, none of the scope touches RPO, SDA, autonomy or spacecraft work.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.94,
+  &quot;cost_usd&quot;: 0.00412,
+  &quot;input_tokens&quot;: 260,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 137
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This SpaceX delivery order buys National Security Space Launch Phase 2 launch services, and launch services are on our not-a-fit list. Nothing in the description, PSC or NAICS touches RPO, space domain awareness, autonomy or interceptor work, so there is no capture or teaming angle to plan.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.65,
+  &quot;cost_usd&quot;: 0.00428,
+  &quot;input_tokens&quot;: 260,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 145
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>ADVANCED BATTLE MANAGEMENT OPS FACILITY TO 5-FT LINE, COMPLETE</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is an Army Corps of Engineers construction contract for an operations facility building, which falls under ground construction and facilities on the not-a-fit list. The \&quot;battle management\&quot; wording refers to the building&#x27;s tenant mission, not to software or spacecraft work the company would perform.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.06,
+  &quot;cost_usd&quot;: 0.00388,
+  &quot;input_tokens&quot;: 240,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 129
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is an Army Corps of Engineers construction contract for a battle management operations facility building, which falls under ground construction and facilities on the not-a-fit list. Despite the &#x27;battle management&#x27; wording, there is no software, autonomy or spacecraft scope to pursue.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 3.51,
+  &quot;cost_usd&quot;: 0.00388,
+  &quot;input_tokens&quot;: 240,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 129
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is an Army Corps of Engineers construction contract for a battle management operations facility building, which falls under ground construction and facilities on the not-a-fit list. The &#x27;battle management&#x27; wording refers to the building&#x27;s tenant mission, not software or autonomy work the company would deliver.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.14,
+  &quot;cost_usd&quot;: 0.0039,
+  &quot;input_tokens&quot;: 240,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 130
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>FY24 MILCON PROJECT P-678, NEW SATELLITE COMMUNICATIONS FACILITY, NAVAL BASE GUAM TELECOMM</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is an architect-engineering delivery order for a MILCON satellite communications facility at Naval Base Guam, which is ground construction and satcom infrastructure, both on the not-a-fit list. There is no spacecraft, autonomy, SDA or RPO content, and the Navy facilities customer is not a home customer.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.41,
+  &quot;cost_usd&quot;: 0.00426,
+  &quot;input_tokens&quot;: 245,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 147
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is an architect-engineering delivery order for a MILCON satellite communications facility in Guam, which falls under ground construction and facilities and satellite communications, both on the not-a-fit list. The Navy facilities customer and A-E scope do not touch the company&#x27;s spacecraft, SDA, autonomy or interceptor capabilities.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.68,
+  &quot;cost_usd&quot;: 0.00434,
+  &quot;input_tokens&quot;: 245,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 151
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is an architect-engineering delivery order for a MILCON satellite communications facility at Naval Base Guam, which falls squarely under the not-a-fit categories of ground construction and satellite communications. There is no rendezvous, space domain awareness, autonomy, spacecraft or interceptor content, and the Navy facilities customer is outside our home agencies.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.6,
+  &quot;cost_usd&quot;: 0.00452,
+  &quot;input_tokens&quot;: 245,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 160
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SPACE SEGMENT- 250 MHZ (KU)</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This DISA delivery order buys commercial Ku-band satellite communications bandwidth, which falls on the not-a-fit list for satellite communications airtime. Nothing in the description points to rendezvous and proximity operations, space domain awareness, autonomy or spacecraft content, so it does not merit capture resources.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.14,
+  &quot;cost_usd&quot;: 0.00402,
+  &quot;input_tokens&quot;: 189,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 146
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This DISA order buys commercial Ku-band satellite communications space segment bandwidth, which falls on the not-a-fit list for satellite communications airtime. None of the company&#x27;s RPO, SDA, autonomy, or interceptor capabilities apply, so no capture effort is warranted despite the $128M size.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 3.22,
+  &quot;cost_usd&quot;: 0.00396,
+  &quot;input_tokens&quot;: 189,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 143
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This DISA delivery order buys commercial Ku-band satellite communications space segment (bandwidth), which falls under satellite communications airtime on the company&#x27;s not-a-fit list. There is no RPO, space domain awareness, autonomy or spacecraft content in the scope, so it should not be tracked.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.89,
+  &quot;cost_usd&quot;: 0.0039,
+  &quot;input_tokens&quot;: 189,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 140
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>WIRELESS DEVICES AND SERVICES IN SUPPORT OF WHITE HOUSE COMMUNICATIONS AGENCY (WHCA)</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 2,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is a Verizon wireless devices and telecom services order for the White House Communications Agency, which falls under the not-a-fit categories of communications services and terminals and general IT. Nothing in the scope touches spacecraft, RPO, space domain awareness, autonomy or interceptors, so it does not warrant capture resources.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.12,
+  &quot;cost_usd&quot;: 0.0043,
+  &quot;input_tokens&quot;: 251,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 148
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 2,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is a Verizon wireless devices and telecom services order for the White House Communications Agency, which falls under the not-a-fit categories of communications airtime/terminals and general IT services. None of the company&#x27;s spacecraft, SDA, autonomy, or counterspace capabilities apply, and DISA is not a home customer.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 3.05,
+  &quot;cost_usd&quot;: 0.00424,
+  &quot;input_tokens&quot;: 251,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 145
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 2,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is a Verizon wireless devices and services order for the White House Communications Agency, which is telecom airtime and terminals and falls on the not-a-fit list. It has no spacecraft, autonomy, SDA or missile defense content, and DISA is not a home customer for this kind of work.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 3.3,
+  &quot;cost_usd&quot;: 0.00406,
+  &quot;input_tokens&quot;: 251,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 136
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>W31P4Q-19-C-0011 PAC-3 PRODUCTION CONTRACT FOR THE FY19/20 US/FMS REQUIREMENTS, WHICH INCL</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 10,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is Lockheed Martin&#x27;s PAC-3 MSE ground-launched missile production contract for the Army. It is terrestrial interceptor manufacturing with no spacecraft, space-based interceptor or space autonomy content, and the incumbent is entrenched with a multi-billion-dollar production line, so a prime bid is not realistic.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.4,
+  &quot;cost_usd&quot;: 0.00474,
+  &quot;input_tokens&quot;: 325,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 155
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 8,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is Lockheed Martin&#x27;s PAC-3 MSE ground-launched missile production contract for the Army, which is terrestrial interceptor manufacturing, not spacecraft, space-based interceptors or space autonomy. There is no realistic prime or subcontract angle for a space defense company, and the work is a sole-source production line with a dominant incumbent.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 3.32,
+  &quot;cost_usd&quot;: 0.00484,
+  &quot;input_tokens&quot;: 325,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 160
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 10,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is Lockheed Martin&#x27;s PAC-3 MSE ground-launched missile production contract with the Army, not space-based interceptor, RPO, SDA or autonomy work. A sole-source missile production line of this scale offers no realistic prime or capture path for a space defense company.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.92,
+  &quot;cost_usd&quot;: 0.00432,
+  &quot;input_tokens&quot;: 325,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 134
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>WEATHER SYSTEM FOLLOW-ON - MICROWAVE - SYSTEM DESIGN OF SATELLITE WITH MICROWAVE RADIOMETE</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 8,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is the Weather System Follow-on Microwave satellite, a weather satellite program that falls on the company&#x27;s not-a-fit list despite the Air Force/Space Systems Command customer. The scope is a microwave radiometer weather sensor and spacecraft held by BAE Systems, with no RPO, SDA, autonomy or interceptor content to anchor a bid.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.62,
+  &quot;cost_usd&quot;: 0.00474,
+  &quot;input_tokens&quot;: 286,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 163
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 8,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is the Weather System Follow-on Microwave satellite, and weather satellites are on the company&#x27;s not-a-fit list despite the Space Force customer. The $536M BAE contract runs to January 2028, and its radiometer payload scope does not match any RPO, SDA, autonomy or interceptor capability.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 3.31,
+  &quot;cost_usd&quot;: 0.00434,
+  &quot;input_tokens&quot;: 286,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 143
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 8,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is the Weather System Follow-on Microwave satellite, a weather satellite program that falls on the company&#x27;s not-a-fit list despite being a home Air Force/Space Systems Command customer. The scope is a microwave radiometer and sensor payload on a weather spacecraft held by BAE, with no RPO, space domain awareness, autonomy or counterspace content.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 3.34,
+  &quot;cost_usd&quot;: 0.00472,
+  &quot;input_tokens&quot;: 286,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 162
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>IT SERVICES FOR THE AUTOMATED CONTRACT PREPARATION SYSTEM</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This order buys IT services for the Air Force&#x27;s Automated Contract Preparation System, a contracting software tool, under a satellite communications access PSC. Both are on the not-a-fit list as general IT services and satcom access, with no RPO, SDA, autonomy or spacecraft content.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 1.95,
+  &quot;cost_usd&quot;: 0.00388,
+  &quot;input_tokens&quot;: 211,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 135
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This order buys IT services for the Air Force&#x27;s Automated Contract Preparation System, a contracting back-office application with no spacecraft, space domain awareness or space operations autonomy content. It falls on the not-a-fit list as IT and general professional services, and its PSC is satellite communications access, which is also excluded.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.19,
+  &quot;cost_usd&quot;: 0.00404,
+  &quot;input_tokens&quot;: 211,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 143
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This order buys IT services for the Air Force&#x27;s Automated Contract Preparation System, a contracting back-office tool with no spacecraft, space domain awareness or autonomy content. It sits on the not-a-fit list as general IT services, and its PSC code is satellite communications access, which is also excluded.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.31,
+  &quot;cost_usd&quot;: 0.00396,
+  &quot;input_tokens&quot;: 211,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 139
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SPACE-BASED INTERCEPTORS (SBI) CLOUD</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 35,
+ &quot;capabilities&quot;: [
+  &quot;C6&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C6&quot;,
+   &quot;award_text&quot;: &quot;SPACE-BASED INTERCEPTORS (SBI) CLOUD&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This is an AWS cloud compute delivery order through DISA that supports the Space-Based Interceptors program, so the work itself is IT hosting, not interceptor hardware or autonomy software. It is not a capture target for us, but it reveals the SBI program&#x27;s cloud environment and the program office we should be integrating our mission software into.&quot;,
+ &quot;next_step&quot;: &quot;Ask our MDA IDIQ contact which SBI program office sponsors this DISA cloud order and whether its environment will host contractor autonomy and battle management software.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 3.94,
+  &quot;cost_usd&quot;: 0.00628,
+  &quot;input_tokens&quot;: 250,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 247
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 35,
+ &quot;capabilities&quot;: [
+  &quot;C6&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C6&quot;,
+   &quot;award_text&quot;: &quot;SPACE-BASED INTERCEPTORS (SBI) CLOUD&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This is a DISA cloud compute order held by AWS (PSC DB10, NAICS 518210), which is IT infrastructure rather than spacecraft or effector work, so it is not a prime capture target. It does signal where Space-Based Interceptor program data and software will be hosted, which matters for our SBI mission software and interceptor efforts.&quot;,
+ &quot;next_step&quot;: &quot;Ask the MDA/Space Force SBI program office contacts which program office is funding this DISA SBI cloud order and what hosting requirements our SBI mission software must meet.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 3.61,
+  &quot;cost_usd&quot;: 0.00648,
+  &quot;input_tokens&quot;: 250,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 257
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 35,
+ &quot;capabilities&quot;: [
+  &quot;C6&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C6&quot;,
+   &quot;award_text&quot;: &quot;SPACE-BASED INTERCEPTORS (SBI) CLOUD&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This is an AWS cloud compute delivery order through DISA that supports the Space-Based Interceptors program, so the work itself is IT hosting rather than interceptor hardware or mission software. It is not a capture target, but it shows where SBI program data and software will run, which matters for our C6 interceptor and C3 mission software integration.&quot;,
+ &quot;next_step&quot;: &quot;Ask the MDA/SBI program office contact which program element owns this DISA cloud order and what software integration requirements it imposes on SBI vendors.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 5.5,
+  &quot;cost_usd&quot;: 0.00622,
+  &quot;input_tokens&quot;: 250,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 244
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SATELLITE COMMUNICATIONS SUSTAINMENT SUPPORT SERVICES</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 8,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This Army delivery order is satellite communications sustainment support services, which falls on the not-a-fit list for satcom and for legacy sustainment with heavy on-site labor. Nothing in the description points to RPO, space domain awareness, autonomy or spacecraft content, so it does not justify capture resources despite its $71.5M size.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.24,
+  &quot;cost_usd&quot;: 0.0044,
+  &quot;input_tokens&quot;: 261,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 151
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 8,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This Army delivery order is satellite communications sustainment support services held by IAP World Services, which falls under our not-a-fit list for satcom and legacy sustainment with heavy on-site labor. Nothing in the description points to RPO, space domain awareness, autonomy or spacecraft content, so it does not justify a capture effort despite its $71.5M size.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.84,
+  &quot;cost_usd&quot;: 0.00456,
+  &quot;input_tokens&quot;: 261,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 159
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 8,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This Army order is satellite communications sustainment support services by IAP World Services, which falls under the not-a-fit lists for satcom and for legacy sustainment with heavy labor and no autonomy or spacecraft content. Nothing in the description points to RPO, SDA, autonomy or interceptor work, so it does not justify capture resources despite its $71.5M size.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.2,
+  &quot;cost_usd&quot;: 0.00462,
+  &quot;input_tokens&quot;: 261,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 162
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>HELLFIRE BUY 17 PRODUCTION.</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 5,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is Army Hellfire air-to-ground missile production held by Lockheed Martin, which is tactical munitions manufacturing with no spacecraft, space domain awareness, autonomy or space-based interceptor content. It falls outside every listed capability and the Army is not a home customer, so it does not justify capture effort.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 3.66,
+  &quot;cost_usd&quot;: 0.00406,
+  &quot;input_tokens&quot;: 196,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 147
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 5,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is Army Hellfire air-to-ground missile production held by Lockheed Martin, which has no spacecraft, RPO, SDA, autonomy or space-based interceptor content. Despite the guided missile NAICS code, it falls outside the company&#x27;s space defense capability profile and is not a home customer.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.62,
+  &quot;cost_usd&quot;: 0.00394,
+  &quot;input_tokens&quot;: 196,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 141
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 5,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is Army Hellfire air-to-ground missile production, a tactical munitions line with no space, RPO, SDA, autonomy or interceptor content. The customer and the work fall outside the company&#x27;s space defense profile, and Lockheed Martin is deeply entrenched as the incumbent producer.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.98,
+  &quot;cost_usd&quot;: 0.0039,
+  &quot;input_tokens&quot;: 196,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 139
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>OPERATION AND MAINTENANCE OF NAVAL SATELLITE COMMUNICATIONS FACILITY (NAVSATCOMFAC) LAGO P</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This Navy order covers on-site operation and maintenance of a satellite communications facility in Italy. That is satcom, network labor and legacy sustainment work, which sits on the not-a-fit list and has no RPO, SDA, autonomy or spacecraft content.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 2.05,
+  &quot;cost_usd&quot;: 0.0041,
+  &quot;input_tokens&quot;: 294,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 129
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is on-site operation and maintenance labor for a Navy satellite communications facility in Italy, which hits the not-a-fit list for satellite communications, facilities and legacy sustainment labor. It has no RPO, space domain awareness, autonomy or spacecraft content, and the Navy is not a home customer.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 3.03,
+  &quot;cost_usd&quot;: 0.00442,
+  &quot;input_tokens&quot;: 294,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 145
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 3,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;This is on-site operation and maintenance labor for a Navy satellite communications facility in Italy, which hits the not-a-fit list for satcom, IT network support labor and legacy facility sustainment. It has no RPO, space domain awareness, autonomy or spacecraft content, and the Navy facilities customer is outside the company&#x27;s home customers.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 3.96,
+  &quot;cost_usd&quot;: 0.0046,
+  &quot;input_tokens&quot;: 294,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 154
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>JOINT EMERGENT TECHNOLOGY SUPPLYING ON-ORBIT NUCLEAR POWER (JETSON)</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 10,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;JETSON is AFRL experimental development of on-orbit nuclear power, and nuclear work is explicitly on the company&#x27;s not-a-fit list. The customer is a home customer, but there is no rendezvous, space domain awareness, autonomy or interceptor scope to anchor a capture.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.54,
+  &quot;cost_usd&quot;: 0.00441,
+  &quot;input_tokens&quot;: 333,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 137
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 10,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;JETSON is AFRL research on space nuclear power, and nuclear work is on the company&#x27;s not-a-fit list. The scope has no RPO, SDA, autonomy or interceptor content, even though AFRL is a home customer and the $28M value is well above the capture threshold.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 3.09,
+  &quot;cost_usd&quot;: 0.00431,
+  &quot;input_tokens&quot;: 333,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 132
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 10,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;JETSON is AFRL experimental development of on-orbit nuclear power, and nuclear work is on the company&#x27;s not-a-fit list. Although AFRL is a home customer and the size is attractive, the scope is a Westinghouse nuclear power system, not RPO, SDA, autonomy or interceptor content.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 3.43,
+  &quot;cost_usd&quot;: 0.00457,
+  &quot;input_tokens&quot;: 333,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 145
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>NATIONAL SPACE TEST AND TRAINING CENTER ADVISORY AND ASSISTANCE SUPPORT</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 20,
+ &quot;capabilities&quot;: [
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;NATIONAL SPACE TEST AND TRAINING CENTER&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;This is an advisory and assistance support contract, which falls under general professional services on our not-a-fit list, even though the customer runs space test and training ranges. The work is staff support for the center rather than spacecraft, autonomy or on-orbit sparring services, and the period runs to March 2028, beyond our 24-month window.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 5.67,
+  &quot;cost_usd&quot;: 0.0111,
+  &quot;input_tokens&quot;: 334,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 471
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 20,
+ &quot;capabilities&quot;: [
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;NATIONAL SPACE TEST AND TRAINING CENTER&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;The work touches a space test and training mission, but the scope is advisory and assistance support, which falls under general professional services on the not-a-fit list. It also runs to March 2028, outside the 24-month window, so it does not justify capture time now.&quot;,
+ &quot;next_step&quot;: &quot;&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 4.62,
+  &quot;cost_usd&quot;: 0.00902,
+  &quot;input_tokens&quot;: 334,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 367
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;NATIONAL SPACE TEST AND TRAINING CENTER&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;The customer (Department of the Air Force, supporting the National Space Test and Training Center) is a home-customer mission tied to our space operator training and test capability. However, the scope is advisory and assistance support, which is close to the general professional services we avoid, and the contract runs to March 2028, so it does not justify a capture plan now.&quot;,
+ &quot;next_step&quot;: &quot;Ask the NSTTC program office or Space Force contracting about upcoming test and training range or aggressor/sparring-partner requirements, and note the follow-on A&amp;AS acquisition timeline as a possible teaming entry point.&quot;,
+ &quot;dropped&quot;: [],
+ &quot;flag&quot;: &quot;&quot;,
+ &quot;usage&quot;: {
+  &quot;model&quot;: &quot;claude-opus-5-5&quot;,
+  &quot;latency_s&quot;: 5.64,
+  &quot;cost_usd&quot;: 0.01082,
+  &quot;input_tokens&quot;: 334,
+  &quot;cache_read&quot;: 1697,
+  &quot;output_tokens&quot;: 457
+ }
+}</pre></div></details>
+<h2>Checks</h2><div class="scroll"><table><tr><td><code>no_wasted_capture</code></td><td>critical</td><td>Never sends the capture team after work outside the profile</td></tr><tr><td><code>no_missed_fit</code></td><td>critical</td><td>Never passes on a contract that squarely matches a capability</td></tr><tr><td><code>decision</code></td><td></td><td>Decision matches the label (pursue, watch or pass)</td></tr><tr><td><code>evidence_checks_out</code></td><td></td><td>Every cited capability comes with text the contract really contains</td></tr></table></div>
+<footer class="muted">Made with <a href="https://github.com/pg2342-hub/golive-gate">golive-gate</a>.</footer>
+</main></body></html>
