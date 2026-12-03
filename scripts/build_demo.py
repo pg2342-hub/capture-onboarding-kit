@@ -79,6 +79,29 @@ def inbox_rows():
     return out
 
 
+SMALL = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on", "or", "the", "to", "with"}
+KEEP = {"SDA", "SSA", "RPO", "LEO", "GEO", "AFRL", "DARPA", "NRO", "MDA", "NSSL", "SBIR", "SOSA", "RF", "II", "III", "IV",
+        "USSPACECOM", "NSTTC", "SNAPET", "EMS", "TES", "STRATFI", "SML", "DAF", "AI", "SBI", "IT", "DISA", "WHCA",
+        "MILCON", "PAC-3", "MSE", "ABMS", "JETSON", "QTY", "D2P2", "LLC", "INC", "NAVSATCOMFAC", "SATCOM", "C2", "A&AS", "ISR",
+        "US", "USA", "NASA", "SSFB", "QZSS-HP", "EC2-S", "GPS", "IDIQ", "CO", "LP", "LC", "ULA", "USSF", "SSC", "ROOSTER", "K2"}
+
+
+def nice(t: str, n: int = 0) -> str:
+    """Title case that keeps acronyms and program codes in capitals; cut at a word boundary when n is set."""
+    if n and len(t) > n:
+        t = t[:n].rsplit(" ", 1)[0].rstrip(",;-") + "..."
+    out = []
+    for i, w in enumerate(t.split()):
+        core = w.strip("(),.;:")
+        if core.upper() in KEEP or any(ch.isdigit() for ch in core):
+            out.append(w.upper() if core.upper() not in {"TO", "INC", "LLC"} or i == 0 else w.capitalize())
+        elif i and core.lower() in SMALL:
+            out.append(w.lower())
+        else:
+            out.append(w.capitalize())
+    return " ".join(out)
+
+
 def funnel_svg(rows):
     """One bar per search term: how Claude split that term's contracts into pursue, watch and pass. Drawn to scale."""
     by = defaultdict(Counter)
@@ -148,8 +171,8 @@ def page_index():
         lab = ex["decision"] + (f" (or {', '.join(ex['also_ok'])})" if ex["also_ok"] else "")
         case_rows.append(
             f'<tr id="case-{c["id"]}" data-tier="{ex["decision"]}"><td class="n">{c["id"]}</td>'
-            f'<td class="tx"><a href="{E(a["url"])}">{E(a["description"][:110].title())}</a>'
-            f'<div class="ch">{E(a["sub_agency"] or "")} · {E((a["recipient"] or "").title())} · {money(a["amount"])} · ends {E(a["end"])}</div></td>'
+            f'<td class="tx"><a href="{E(a["url"])}">{E(nice(a["description"], 110))}</a>'
+            f'<div class="ch">{E(a["sub_agency"] or "")} · {E(nice(a["recipient"] or ""))} · {money(a["amount"])} · ends {E(a["end"])}</div></td>'
             f'<td><b>{E(lab)}</b><div class="why">{E(ex["why"])}</div></td>'
             f'{run_cell(rc.get(c["id"]))}{run_cell(cr)}'
             f'<td class="tx ch">{E(ev)}</td></tr>')
@@ -159,8 +182,8 @@ def page_index():
         a, o = r["a"], r["o"]
         q = "; ".join(f'{e["capability"]} "{e["award_text"]}"' for e in o["evidence"])
         pur_rows.append(
-            f'<tr><td class="tx"><a href="{E(a["url"])}">{E(a["description"][:100].title())}</a>'
-            f'<div class="ch">{E(a["sub_agency"] or "")} · incumbent {E((a["recipient"] or "").title())}</div></td>'
+            f'<tr><td class="tx"><a href="{E(a["url"])}">{E(nice(a["description"], 100))}</a>'
+            f'<div class="ch">{E(a["sub_agency"] or "")} · incumbent {E(nice(a["recipient"] or ""))}</div></td>'
             f'<td class="n">{money(a["amount"])}</td><td class="n">{E(a["end"])}</td>'
             f'<td class="tx ch">{E(q)}</td><td class="tx ch">{E(o.get("next_step", ""))}</td></tr>')
 
@@ -233,7 +256,7 @@ def page_health():
                 f'<span class="gate {badge}">{E(r["state"].upper())}</span>{"<span class=xp>READY TO EXPAND</span>" if r["expand"] else ""}'
                 f'<span class="ts">{E(r["segment"])}</span>'
                 f'<span class="tm">{r["active"]} of {r["seats"]} seats active · accepts {r["accept_rate"]:.0%} of inbox · '
-                f'{r["plans"]} capture plans · {r["bids"]} bids · renewal in {r["weeks_to_renewal"]} weeks</span>'
+                f'{r["plans"]} capture plan{"s" * (r["plans"] != 1)} · {r["bids"]} bid{"s" * (r["bids"] != 1)} · renewal in {r["weeks_to_renewal"]} weeks</span>'
                 f'<ul class="tf">{fl}</ul></button>')
         bar = "".join(f'<span class="bar {k.replace(" ", "")}" style="flex:{cnt[k]}">{cnt[k]} {k}</span>' for k in ("healthy", "watch", "at risk") if cnt[k])
         panes.append(f'<div class="pane" data-w="{w}" {"hidden" if w != 4 else ""}><div class="sum">{bar}</div>'

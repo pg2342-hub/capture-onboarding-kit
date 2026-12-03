@@ -24,7 +24,7 @@ golive run golive.yml --agent agent:claude_replay --out reports/claude
 python scripts/build_demo.py
 ```
 
-CI replays the recorded Claude runs through the same guard and gate, so it needs no key. The `live runs` workflow pulls fresh USAspending data and records new Claude runs.
+CI replays the recorded Claude runs through the same guard and gate, so it needs no key. The `live runs` workflow pulls fresh USAspending data and records new Claude runs. Calls that hit the API's concurrency limit are retried, never graded as answers; the `fill` step re-calls only those (used once, for 5 of 90 eval calls and 1 inbox call on 2026-12-03).
 
 ## Data
 
