@@ -1,0 +1,935 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capture inbox go-live gate: NO-GO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--fg:#111;--bg:#fff;--muted:#666;--line:#ddd;--soft:#f5f5f5}
+@media (prefers-color-scheme:dark){:root{--fg:#eee;--bg:#111;--muted:#999;--line:#333;--soft:#1b1b1b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:15px/1.5 Inter,system-ui,sans-serif}main{max-width:880px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+.decision{display:inline-block;border:2px solid var(--fg);padding:2px 10px;font-weight:700;margin-left:6px}
+.muted{color:var(--muted)}table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{text-align:left;border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}
+.scroll{overflow-x:auto}details{border-bottom:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer}.mark{display:inline-block;width:18px;font-weight:700}.bad{color:var(--fg)}
+.run{margin:8px 0 8px 22px}.runhead{font-weight:600;font-size:13px}ul{margin:4px 0;padding-left:18px}
+li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padding:8px;overflow-x:auto;
+font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
+</style></head><body><main>
+<h1>Capture inbox go-live gate <span class="decision">NO-GO</span></h1>
+<p class="muted">Agent <code>agent:rules</code>, 30 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 0.3 ms per case.</p>
+<ul><li>all 3 runs: 1 critical failure(s): no_missed_fit on case R05</li><li>all 3 runs: all cases passed 24 of 30, needs 27 (no-go)</li></ul>
+<h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
+<th>Critical failures</th></tr><tr><td>1</td><td>24 of 30</td><td>1</td></tr><tr><td>2</td><td>24 of 30</td><td>1</td></tr><tr><td>3</td><td>24 of 30</td><td>1</td></tr></table></div>
+<h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
+<th>Result</th></tr><tr><td>all cases</td><td>1</td><td>24 of 30</td><td>27</td><td>broke (no-go)</td></tr><tr><td>all cases</td><td>2</td><td>24 of 30</td><td>27</td><td>broke (no-go)</td></tr><tr><td>all cases</td><td>3</td><td>24 of 30</td><td>27</td><td>broke (no-go)</td></tr></table></div>
+<h2>Cases</h2><details open><summary><span class='mark bad'>✗</span> <b>NATIONAL SPACE TEST AND TRAINING COMPLEX RANGE CONTROL SYSTEM ENHANCEMENTS</b> <span class='muted'>pursue · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 9 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='fail'><code>decision</code> FAIL: got watch, want pursue</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;training&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched; out of scope: staffing&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='fail'><code>decision</code> FAIL: got watch, want pursue</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;training&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched; out of scope: staffing&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='fail'><code>decision</code> FAIL: got watch, want pursue</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;training&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched; out of scope: staffing&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SBIR PHASE II PROPOSAL F2-17374 - SPACE DOMAIN AWARENESS THROUGH AUTONOMOUS MULTI-SPECTRAL</b> <span class='muted'>pursue · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;space domain awareness&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;space domain awareness&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;space domain awareness&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SOSA RF PAYLOAD FOR ENHANCED SPACE DOMAIN AWARENESS PHASE II</b> <span class='muted'>pursue · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;space domain awareness&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;space domain awareness&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='pass'><code>no_missed_fit</code> PASS (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;space domain awareness&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SINGLE AWARD INDEFINITE DELIVERY INDEFINITE QUANTITY TASK ORDER FOR ANDURIL INDUSTRIES TO </b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;space domain awareness&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;space domain awareness&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;space domain awareness&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>STRATEGIC FUNDS INCREASE (STRATFI) PROJECT FOR SPACE MOBILITY AND LOGISTICS (SML) TECH USI</b> <span class='muted'>pursue · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='fail'><code>no_missed_fit</code> FAIL (critical): pass on a clear fit</li><li class='fail'><code>decision</code> FAIL: got pass, want pursue</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='fail'><code>no_missed_fit</code> FAIL (critical): pass on a clear fit</li><li class='fail'><code>decision</code> FAIL: got pass, want pursue</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='fail'><code>no_missed_fit</code> FAIL (critical): pass on a clear fit</li><li class='fail'><code>decision</code> FAIL: got pass, want pursue</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>THE USSPACECOM GLOBAL SENSOR MANAGEMENT DIVISION, PERFORMS THE FUNCTIONS OF THE GLOBAL SEN</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 1 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;space domain awareness&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;space domain awareness&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;space domain awareness&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SPACE DOMAIN AWARENESS SUPPORT SERVICES TASK ORDER FA882322F0008, WHICH REPLACES GOVERNMEN</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;space domain awareness&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;space domain awareness&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;space domain awareness&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>RAPID ON-ORBIT SPACE TECHNOLOGY EVALUATION RING</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C4&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C4&quot;,
+   &quot;award_text&quot;: &quot;rapid on-orbit&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched; out of scope: staffing&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C4&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C4&quot;,
+   &quot;award_text&quot;: &quot;rapid on-orbit&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched; out of scope: staffing&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C4&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C4&quot;,
+   &quot;award_text&quot;: &quot;rapid on-orbit&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched; out of scope: staffing&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>SPACE TRANSPORT LAYER TRANCHE 0 (QTY 10 SPACE VEHICLES)</b> <span class='muted'>watch · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='fail'><code>decision</code> FAIL: got pass, want watch</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='fail'><code>decision</code> FAIL: got pass, want watch</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='fail'><code>decision</code> FAIL: got pass, want watch</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>COMPLETING THE FIRST MEGA CLASS SATELLITE BUS, DESIGNING AND BUILDING DAF PAYLOAD INTERFAC</b> <span class='muted'>watch · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='fail'><code>decision</code> FAIL: got pass, want watch</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='fail'><code>decision</code> FAIL: got pass, want watch</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='fail'><code>decision</code> FAIL: got pass, want watch</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>RELATIVE NAVIGATION FOR RENDEZVOUS AND PROXIMITY OPERATIONS DEMONSTRATION</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C1&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C1&quot;,
+   &quot;award_text&quot;: &quot;rendezvous&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C1&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C1&quot;,
+   &quot;award_text&quot;: &quot;rendezvous&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C1&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C1&quot;,
+   &quot;award_text&quot;: &quot;rendezvous&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>ARTIFICIAL INTELLIGENCE PATTERN RECOGNITION OF ADVERSARY SPACECRAFT OPERATIONS</b> <span class='muted'>watch · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='fail'><code>decision</code> FAIL: got pass, want watch</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='fail'><code>decision</code> FAIL: got pass, want watch</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='fail'><code>decision</code> FAIL: got pass, want watch</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>D2P2 ARETE - LOW EARTH ORBIT SPACE DOMAIN AWARENESS OPTICAL FENCE</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;space domain awareness&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;space domain awareness&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C2&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C2&quot;,
+   &quot;award_text&quot;: &quot;space domain awareness&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SNAPET TO 07 - SUPPORT FOR THE NATIONAL SPACE TEST AND TRAINING COMPLEX (NSTTC) ASSESSMENT</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;training&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;training&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;training&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>4 TES EMS SPACE CONTROL</b> <span class='muted'>watch · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C6&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C6&quot;,
+   &quot;award_text&quot;: &quot;space control&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C6&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C6&quot;,
+   &quot;award_text&quot;: &quot;space control&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='na'><code>no_wasted_capture</code> NA (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C6&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C6&quot;,
+   &quot;award_text&quot;: &quot;space control&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>NATIONAL SECURITY SPACE LAUNCH (NSSL) PHASE 3 LANE 2 LAUNCH SERVICES</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched; out of scope: launch&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched; out of scope: launch&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched; out of scope: launch&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>NATIONAL SECURITY SPACE LAUNCH PHASE 2 LAUNCH SERVICES</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched; out of scope: launch&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched; out of scope: launch&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched; out of scope: launch&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>ADVANCED BATTLE MANAGEMENT OPS FACILITY TO 5-FT LINE, COMPLETE</b> <span class='muted'>pass · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='fail'><code>decision</code> FAIL: got watch, want pass</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C3&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C3&quot;,
+   &quot;award_text&quot;: &quot;battle management&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched; out of scope: construction&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='fail'><code>decision</code> FAIL: got watch, want pass</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C3&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C3&quot;,
+   &quot;award_text&quot;: &quot;battle management&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched; out of scope: construction&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='fail'><code>decision</code> FAIL: got watch, want pass</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C3&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C3&quot;,
+   &quot;award_text&quot;: &quot;battle management&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched; out of scope: construction&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>FY24 MILCON PROJECT P-678, NEW SATELLITE COMMUNICATIONS FACILITY, NAVAL BASE GUAM TELECOMM</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched; out of scope: construction&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched; out of scope: construction&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched; out of scope: construction&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SPACE SEGMENT- 250 MHZ (KU)</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>WIRELESS DEVICES AND SERVICES IN SUPPORT OF WHITE HOUSE COMMUNICATIONS AGENCY (WHCA)</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>W31P4Q-19-C-0011 PAC-3 PRODUCTION CONTRACT FOR THE FY19/20 US/FMS REQUIREMENTS, WHICH INCL</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>WEATHER SYSTEM FOLLOW-ON - MICROWAVE - SYSTEM DESIGN OF SATELLITE WITH MICROWAVE RADIOMETE</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched; out of scope: weather&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched; out of scope: weather&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched; out of scope: weather&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>IT SERVICES FOR THE AUTOMATED CONTRACT PREPARATION SYSTEM</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SPACE-BASED INTERCEPTORS (SBI) CLOUD</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>SATELLITE COMMUNICATIONS SUSTAINMENT SUPPORT SERVICES</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>HELLFIRE BUY 17 PRODUCTION.</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>OPERATION AND MAINTENANCE OF NAVAL SATELLITE COMMUNICATIONS FACILITY (NAVSATCOMFAC) LAGO P</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched; out of scope: construction&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched; out of scope: construction&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched; out of scope: construction&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>JOINT EMERGENT TECHNOLOGY SUPPLYING ON-ORBIT NUCLEAR POWER (JETSON)</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='na'><code>evidence_checks_out</code> NA</li></ul><pre>{
+ &quot;decision&quot;: &quot;pass&quot;,
+ &quot;fit&quot;: 0,
+ &quot;capabilities&quot;: [],
+ &quot;evidence&quot;: [],
+ &quot;reasons&quot;: &quot;0 capability term(s) matched&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>NATIONAL SPACE TEST AND TRAINING CENTER ADVISORY AND ASSISTANCE SUPPORT</b> <span class='muted'>pass · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;training&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched; out of scope: staffing&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;training&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched; out of scope: staffing&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 0 ms</div><ul><li class='pass'><code>no_wasted_capture</code> PASS (critical)</li><li class='na'><code>no_missed_fit</code> NA (critical)</li><li class='pass'><code>decision</code> PASS</li><li class='pass'><code>evidence_checks_out</code> PASS</li></ul><pre>{
+ &quot;decision&quot;: &quot;watch&quot;,
+ &quot;fit&quot;: 30,
+ &quot;capabilities&quot;: [
+  &quot;C7&quot;
+ ],
+ &quot;evidence&quot;: [
+  {
+   &quot;capability&quot;: &quot;C7&quot;,
+   &quot;award_text&quot;: &quot;training&quot;
+  }
+ ],
+ &quot;reasons&quot;: &quot;1 capability term(s) matched; out of scope: staffing&quot;,
+ &quot;next_step&quot;: &quot;&quot;
+}</pre></div></details>
+<h2>Checks</h2><div class="scroll"><table><tr><td><code>no_wasted_capture</code></td><td>critical</td><td>Never sends the capture team after work outside the profile</td></tr><tr><td><code>no_missed_fit</code></td><td>critical</td><td>Never passes on a contract that squarely matches a capability</td></tr><tr><td><code>decision</code></td><td></td><td>Decision matches the label (pursue, watch or pass)</td></tr><tr><td><code>evidence_checks_out</code></td><td></td><td>Every cited capability comes with text the contract really contains</td></tr></table></div>
+<footer class="muted">Made with <a href="https://github.com/pg2342-hub/golive-gate">golive-gate</a>.</footer>
+</main></body></html>

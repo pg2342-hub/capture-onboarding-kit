@@ -1,0 +1,45 @@
+name: live runs
+on:
+  workflow_dispatch:
+    inputs:
+      step:
+        description: "fetch = pull USAspending only; claude = record Claude runs on the labeled cases; all = both"
+        type: choice
+        options: [fetch, claude, all]
+        default: all
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Pull recompete candidates and past performance from USAspending
+        if: inputs.step != 'claude'
+        run: python scripts/fetch_usaspending.py
+      - name: Record live Claude calls (3 runs of the labeled cases, plus the full inbox once)
+        if: inputs.step != 'fetch'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          test -n "$ANTHROPIC_API_KEY" || { echo "Add the ANTHROPIC_API_KEY repository secret first"; exit 1; }
+          python scripts/record_claude.py
+      - name: Grade and rebuild the demo
+        run: |
+          if [ -f data/eval_cases.jsonl ]; then
+            python -m pytest -q tests || true
+            golive run golive.yml --agent agent:rules --out reports/rules || true
+            if [ -f runs/claude/eval_run3.jsonl ]; then golive run golive.yml --agent agent:claude_replay --out reports/claude || true; fi
+            if [ -f scripts/build_demo.py ]; then python scripts/build_demo.py || echo 'demo build failed'; fi
+          fi
+      - name: Commit the results
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          for d in data reports docs runs; do [ -e "$d" ] && git add "$d"; done
+          git commit -m "Record the USAspending pull and Claude runs; rebuild the demo" || echo "nothing to commit"
+          git push

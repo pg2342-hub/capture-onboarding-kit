@@ -1,0 +1,44 @@
+# Capability profile for the onboarding pilot: a venture-backed space defense company, written from its
+# public website and press coverage. The company is described, not named.
+# Each capability has an id the agent must cite and the plain words a contracting office would use.
+company: A venture-backed space defense company
+built_on: 2026-12-02
+summary: >
+  Builds autonomous spacecraft for rendezvous and proximity operations, autonomy and mission software for
+  space operations, advanced payloads and space-based interceptors for the US and its allies. Holds Space Force
+  SBIR and responsive-space awards and a place on a Missile Defense Agency multiple-award IDIQ.
+capabilities:
+  - id: C1
+    name: Autonomous rendezvous and proximity operations spacecraft
+    words: [rendezvous, proximity operations, RPO, inspector, inspection, orbital pursuit, close approach, characterization of resident space objects]
+  - id: C2
+    name: Space domain awareness software and data
+    words: [space domain awareness, SDA, space situational awareness, SSA, tracking, catalog, custody, orbit determination, sensor tasking]
+  - id: C3
+    name: Autonomy and mission software for space operations (command and control)
+    words: [autonomy, mission software, command and control, C2, battle management, operations center software, human-machine teaming]
+  - id: C4
+    name: Tactically responsive space missions
+    words: [tactically responsive space, TacRS, responsive launch, rapid on-orbit, hot standby]
+  - id: C5
+    name: Small satellite design, production and on-orbit operations
+    words: [smallsat, small satellite, spacecraft bus, satellite production, on-orbit operations, mission operations, LEO, GEO]
+  - id: C6
+    name: Space-based interceptors and counterspace effectors
+    words: [space-based interceptor, missile defense, counterspace, space control, orbital warfare, effector, Golden Dome]
+  - id: C7
+    name: Training and test for space operators (live, virtual, on-orbit sparring)
+    words: [training, guardian training, live training, exercise, test and evaluation, aggressor, sparring partner, range]
+not_a_fit:
+  # Work outside the profile. Pursuing these wastes capture hours.
+  - launch services or launch vehicles
+  - ground construction, facilities, real estate or base operations
+  - satellite communications airtime or terminals
+  - IT help desk, staffing, administrative or general professional services
+  - weather satellites and earth observation imagery purchases
+  - nuclear, propulsion test stands or rocket engine work
+  - legacy system sustainment with heavy on-site labor and no autonomy or spacecraft content
+rules_of_thumb:
+  - Space Force, Space Systems Command, Space Development Agency, AFRL, DARPA, NRO and Missile Defense Agency are home customers.
+  - Prefer awards ending in the next 24 months that are large enough to justify a capture effort (over $2M).
+  - A big incumbent sustainment contract is usually watch, not pursue, unless the scope is RPO, SDA or autonomy.

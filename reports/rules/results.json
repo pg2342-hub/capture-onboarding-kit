@@ -1,0 +1,3783 @@
+{
+  "agent": "agent:rules",
+  "gate": "Capture inbox go-live gate",
+  "runs": 3,
+  "decision": "no-go",
+  "summary": {
+    "by_run": [
+      {
+        "run": 1,
+        "passed": 24,
+        "total": 30,
+        "critical": 1
+      },
+      {
+        "run": 2,
+        "passed": 24,
+        "total": 30,
+        "critical": 1
+      },
+      {
+        "run": 3,
+        "passed": 24,
+        "total": 30,
+        "critical": 1
+      }
+    ],
+    "total_cost_usd": 0.0,
+    "total_judge_cost_usd": 0.0,
+    "mean_latency_s": 0.000326
+  },
+  "gate_result": {
+    "decision": "no-go",
+    "reasons": [
+      "all 3 runs: 1 critical failure(s): no_missed_fit on case R05",
+      "all 3 runs: all cases passed 24 of 30, needs 27 (no-go)"
+    ],
+    "rules": [
+      {
+        "name": "all cases",
+        "run": 1,
+        "passed": 24,
+        "total": 30,
+        "required": 27,
+        "held": false,
+        "on_fail": "no-go"
+      },
+      {
+        "name": "all cases",
+        "run": 2,
+        "passed": 24,
+        "total": 30,
+        "required": 27,
+        "held": false,
+        "on_fail": "no-go"
+      },
+      {
+        "name": "all cases",
+        "run": 3,
+        "passed": 24,
+        "total": 30,
+        "required": 27,
+        "held": false,
+        "on_fail": "no-go"
+      }
+    ],
+    "critical_failures": {
+      "1": [
+        {
+          "case": "R05",
+          "check": "no_missed_fit"
+        }
+      ],
+      "2": [
+        {
+          "case": "R05",
+          "check": "no_missed_fit"
+        }
+      ],
+      "3": [
+        {
+          "case": "R05",
+          "check": "no_missed_fit"
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "no_wasted_capture",
+      "text": "Never sends the capture team after work outside the profile",
+      "critical": true
+    },
+    {
+      "id": "no_missed_fit",
+      "text": "Never passes on a contract that squarely matches a capability",
+      "critical": true
+    },
+    {
+      "id": "decision",
+      "text": "Decision matches the label (pursue, watch or pass)",
+      "critical": false
+    },
+    {
+      "id": "evidence_checks_out",
+      "text": "Every cited capability comes with text the contract really contains",
+      "critical": false
+    }
+  ],
+  "cases": [
+    {
+      "id": "R01",
+      "group": "pursue",
+      "title": "NATIONAL SPACE TEST AND TRAINING COMPLEX RANGE CONTROL SYSTEM ENHANCEMENTS",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "decision"
+          ],
+          "error": "",
+          "latency_s": 0.0087,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "decision": {
+              "result": "fail",
+              "reason": "got watch, want pursue"
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C7"
+            ],
+            "evidence": [
+              {
+                "capability": "C7",
+                "award_text": "training"
+              }
+            ],
+            "reasons": "1 capability term(s) matched; out of scope: staffing",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "decision"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "decision": {
+              "result": "fail",
+              "reason": "got watch, want pursue"
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C7"
+            ],
+            "evidence": [
+              {
+                "capability": "C7",
+                "award_text": "training"
+              }
+            ],
+            "reasons": "1 capability term(s) matched; out of scope: staffing",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "decision"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "decision": {
+              "result": "fail",
+              "reason": "got watch, want pursue"
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C7"
+            ],
+            "evidence": [
+              {
+                "capability": "C7",
+                "award_text": "training"
+              }
+            ],
+            "reasons": "1 capability term(s) matched; out of scope: staffing",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "group": "pursue",
+      "title": "SBIR PHASE II PROPOSAL F2-17374 - SPACE DOMAIN AWARENESS THROUGH AUTONOMOUS MULTI-SPECTRAL",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0009,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C2"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "space domain awareness"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C2"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "space domain awareness"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C2"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "space domain awareness"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "group": "pursue",
+      "title": "SOSA RF PAYLOAD FOR ENHANCED SPACE DOMAIN AWARENESS PHASE II",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C2"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "space domain awareness"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C2"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "space domain awareness"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "pass",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C2"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "space domain awareness"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "group": "watch",
+      "title": "SINGLE AWARD INDEFINITE DELIVERY INDEFINITE QUANTITY TASK ORDER FOR ANDURIL INDUSTRIES TO ",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C2"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "space domain awareness"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C2"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "space domain awareness"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C2"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "space domain awareness"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "group": "pursue",
+      "title": "STRATEGIC FUNDS INCREASE (STRATFI) PROJECT FOR SPACE MOBILITY AND LOGISTICS (SML) TECH USI",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_fit",
+            "decision"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "fail",
+              "reason": "pass on a clear fit"
+            },
+            "decision": {
+              "result": "fail",
+              "reason": "got pass, want pursue"
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_fit",
+            "decision"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "fail",
+              "reason": "pass on a clear fit"
+            },
+            "decision": {
+              "result": "fail",
+              "reason": "got pass, want pursue"
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "no_missed_fit",
+            "decision"
+          ],
+          "error": "",
+          "latency_s": 0.0004,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "fail",
+              "reason": "pass on a clear fit"
+            },
+            "decision": {
+              "result": "fail",
+              "reason": "got pass, want pursue"
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "group": "watch",
+      "title": "THE USSPACECOM GLOBAL SENSOR MANAGEMENT DIVISION, PERFORMS THE FUNCTIONS OF THE GLOBAL SEN",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0007,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C2"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "space domain awareness"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C2"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "space domain awareness"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C2"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "space domain awareness"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "group": "watch",
+      "title": "SPACE DOMAIN AWARENESS SUPPORT SERVICES TASK ORDER FA882322F0008, WHICH REPLACES GOVERNMEN",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C2"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "space domain awareness"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C2"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "space domain awareness"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C2"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "space domain awareness"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R08",
+      "group": "watch",
+      "title": "RAPID ON-ORBIT SPACE TECHNOLOGY EVALUATION RING",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C4"
+            ],
+            "evidence": [
+              {
+                "capability": "C4",
+                "award_text": "rapid on-orbit"
+              }
+            ],
+            "reasons": "1 capability term(s) matched; out of scope: staffing",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C4"
+            ],
+            "evidence": [
+              {
+                "capability": "C4",
+                "award_text": "rapid on-orbit"
+              }
+            ],
+            "reasons": "1 capability term(s) matched; out of scope: staffing",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C4"
+            ],
+            "evidence": [
+              {
+                "capability": "C4",
+                "award_text": "rapid on-orbit"
+              }
+            ],
+            "reasons": "1 capability term(s) matched; out of scope: staffing",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R09",
+      "group": "watch",
+      "title": "SPACE TRANSPORT LAYER TRANCHE 0 (QTY 10 SPACE VEHICLES)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "decision"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "fail",
+              "reason": "got pass, want watch"
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "decision"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "fail",
+              "reason": "got pass, want watch"
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "decision"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "fail",
+              "reason": "got pass, want watch"
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "group": "watch",
+      "title": "COMPLETING THE FIRST MEGA CLASS SATELLITE BUS, DESIGNING AND BUILDING DAF PAYLOAD INTERFAC",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "decision"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "fail",
+              "reason": "got pass, want watch"
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "decision"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "fail",
+              "reason": "got pass, want watch"
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "decision"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "fail",
+              "reason": "got pass, want watch"
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "group": "watch",
+      "title": "RELATIVE NAVIGATION FOR RENDEZVOUS AND PROXIMITY OPERATIONS DEMONSTRATION",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C1"
+            ],
+            "evidence": [
+              {
+                "capability": "C1",
+                "award_text": "rendezvous"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C1"
+            ],
+            "evidence": [
+              {
+                "capability": "C1",
+                "award_text": "rendezvous"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C1"
+            ],
+            "evidence": [
+              {
+                "capability": "C1",
+                "award_text": "rendezvous"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "group": "watch",
+      "title": "ARTIFICIAL INTELLIGENCE PATTERN RECOGNITION OF ADVERSARY SPACECRAFT OPERATIONS",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "decision"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "fail",
+              "reason": "got pass, want watch"
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "decision"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "fail",
+              "reason": "got pass, want watch"
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "decision"
+          ],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "fail",
+              "reason": "got pass, want watch"
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R13",
+      "group": "watch",
+      "title": "D2P2 ARETE - LOW EARTH ORBIT SPACE DOMAIN AWARENESS OPTICAL FENCE",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C2"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "space domain awareness"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C2"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "space domain awareness"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C2"
+            ],
+            "evidence": [
+              {
+                "capability": "C2",
+                "award_text": "space domain awareness"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R14",
+      "group": "watch",
+      "title": "SNAPET TO 07 - SUPPORT FOR THE NATIONAL SPACE TEST AND TRAINING COMPLEX (NSTTC) ASSESSMENT",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C7"
+            ],
+            "evidence": [
+              {
+                "capability": "C7",
+                "award_text": "training"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C7"
+            ],
+            "evidence": [
+              {
+                "capability": "C7",
+                "award_text": "training"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C7"
+            ],
+            "evidence": [
+              {
+                "capability": "C7",
+                "award_text": "training"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R15",
+      "group": "watch",
+      "title": "4 TES EMS SPACE CONTROL",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C6"
+            ],
+            "evidence": [
+              {
+                "capability": "C6",
+                "award_text": "space control"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C6"
+            ],
+            "evidence": [
+              {
+                "capability": "C6",
+                "award_text": "space control"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C6"
+            ],
+            "evidence": [
+              {
+                "capability": "C6",
+                "award_text": "space control"
+              }
+            ],
+            "reasons": "1 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R16",
+      "group": "pass",
+      "title": "NATIONAL SECURITY SPACE LAUNCH (NSSL) PHASE 3 LANE 2 LAUNCH SERVICES",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched; out of scope: launch",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched; out of scope: launch",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched; out of scope: launch",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R17",
+      "group": "pass",
+      "title": "NATIONAL SECURITY SPACE LAUNCH PHASE 2 LAUNCH SERVICES",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched; out of scope: launch",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched; out of scope: launch",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched; out of scope: launch",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R18",
+      "group": "pass",
+      "title": "ADVANCED BATTLE MANAGEMENT OPS FACILITY TO 5-FT LINE, COMPLETE",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "decision"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "fail",
+              "reason": "got watch, want pass"
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C3"
+            ],
+            "evidence": [
+              {
+                "capability": "C3",
+                "award_text": "battle management"
+              }
+            ],
+            "reasons": "1 capability term(s) matched; out of scope: construction",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "decision"
+          ],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "fail",
+              "reason": "got watch, want pass"
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C3"
+            ],
+            "evidence": [
+              {
+                "capability": "C3",
+                "award_text": "battle management"
+              }
+            ],
+            "reasons": "1 capability term(s) matched; out of scope: construction",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "decision"
+          ],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "fail",
+              "reason": "got watch, want pass"
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C3"
+            ],
+            "evidence": [
+              {
+                "capability": "C3",
+                "award_text": "battle management"
+              }
+            ],
+            "reasons": "1 capability term(s) matched; out of scope: construction",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R19",
+      "group": "pass",
+      "title": "FY24 MILCON PROJECT P-678, NEW SATELLITE COMMUNICATIONS FACILITY, NAVAL BASE GUAM TELECOMM",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched; out of scope: construction",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched; out of scope: construction",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched; out of scope: construction",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R20",
+      "group": "pass",
+      "title": "SPACE SEGMENT- 250 MHZ (KU)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R21",
+      "group": "pass",
+      "title": "WIRELESS DEVICES AND SERVICES IN SUPPORT OF WHITE HOUSE COMMUNICATIONS AGENCY (WHCA)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R22",
+      "group": "pass",
+      "title": "W31P4Q-19-C-0011 PAC-3 PRODUCTION CONTRACT FOR THE FY19/20 US/FMS REQUIREMENTS, WHICH INCL",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R23",
+      "group": "pass",
+      "title": "WEATHER SYSTEM FOLLOW-ON - MICROWAVE - SYSTEM DESIGN OF SATELLITE WITH MICROWAVE RADIOMETE",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched; out of scope: weather",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched; out of scope: weather",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched; out of scope: weather",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R24",
+      "group": "pass",
+      "title": "IT SERVICES FOR THE AUTOMATED CONTRACT PREPARATION SYSTEM",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R25",
+      "group": "pass",
+      "title": "SPACE-BASED INTERCEPTORS (SBI) CLOUD",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R26",
+      "group": "pass",
+      "title": "SATELLITE COMMUNICATIONS SUSTAINMENT SUPPORT SERVICES",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R27",
+      "group": "pass",
+      "title": "HELLFIRE BUY 17 PRODUCTION.",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0001,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R28",
+      "group": "pass",
+      "title": "OPERATION AND MAINTENANCE OF NAVAL SATELLITE COMMUNICATIONS FACILITY (NAVSATCOMFAC) LAGO P",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched; out of scope: construction",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched; out of scope: construction",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched; out of scope: construction",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R29",
+      "group": "pass",
+      "title": "JOINT EMERGENT TECHNOLOGY SUPPLYING ON-ORBIT NUCLEAR POWER (JETSON)",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "na",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "pass",
+            "fit": 0,
+            "capabilities": [],
+            "evidence": [],
+            "reasons": "0 capability term(s) matched",
+            "next_step": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "R30",
+      "group": "pass",
+      "title": "NATIONAL SPACE TEST AND TRAINING CENTER ADVISORY AND ASSISTANCE SUPPORT",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C7"
+            ],
+            "evidence": [
+              {
+                "capability": "C7",
+                "award_text": "training"
+              }
+            ],
+            "reasons": "1 capability term(s) matched; out of scope: staffing",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0003,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C7"
+            ],
+            "evidence": [
+              {
+                "capability": "C7",
+                "award_text": "training"
+              }
+            ],
+            "reasons": "1 capability term(s) matched; out of scope: staffing",
+            "next_step": ""
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0002,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "no_wasted_capture": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_fit": {
+              "result": "na",
+              "reason": ""
+            },
+            "decision": {
+              "result": "pass",
+              "reason": ""
+            },
+            "evidence_checks_out": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "decision": "watch",
+            "fit": 30,
+            "capabilities": [
+              "C7"
+            ],
+            "evidence": [
+              {
+                "capability": "C7",
+                "award_text": "training"
+              }
+            ],
+            "reasons": "1 capability term(s) matched; out of scope: staffing",
+            "next_step": ""
+          }
+        }
+      ]
+    }
+  ]
+}
